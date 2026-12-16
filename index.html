@@ -1,0 +1,2583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>A Brighter Year, Still Us — For Mas Dipta (2027)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Quicksand', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+            hand: ['Caveat', 'cursive'],
+          },
+          colors: {
+            skysoft: '#e0f2fe',
+            skybright: '#bae6fd',
+            cream: '#fffdf9',
+            sunshine: '#fde047',
+            sunwarm: '#facc15',
+            lavender: '#e9d5ff',
+            pinkgentle: '#fbcfe8',
+            goldchampagne: '#d97706',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --sky-top: #7dd3fc;
+      --sky-mid: #bae6fd;
+      --sky-bot: #fefce8;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: 'Quicksand', sans-serif;
+      color: #334155;
+      background: linear-gradient(180deg, #87cefa 0%, #bae6fd 38%, #e0f2fe 72%, #fef9c3 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* Subtle tactile paper texture overlay */
+    .paper-grain {
+      background-image: radial-gradient(rgba(180, 140, 90, 0.08) 1px, transparent 0),
+                        radial-gradient(rgba(120, 160, 210, 0.06) 1px, transparent 0);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+    }
+
+    .storybook-card {
+      background: rgba(255, 253, 249, 0.92);
+      backdrop-filter: blur(10px);
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 20px 50px -15px rgba(56, 118, 175, 0.22),
+                  0 6px 18px -6px rgba(217, 119, 6, 0.12),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+
+    /* Washi tape decorative strips */
+    .washi-tape {
+      position: relative;
+    }
+    .washi-tape::before {
+      content: '';
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 110px;
+      height: 26px;
+      background: linear-gradient(90deg, rgba(251, 207, 232, 0.82), rgba(233, 213, 255, 0.85));
+      border-left: 2px dashed rgba(255,255,255,0.7);
+      border-right: 2px dashed rgba(255,255,255,0.7);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    .washi-yellow::before {
+      background: linear-gradient(90deg, rgba(253, 224, 71, 0.78), rgba(254, 240, 138, 0.85));
+      transform: translateX(-50%) rotate(2.5deg);
+    }
+
+    .washi-blue::before {
+      background: linear-gradient(90deg, rgba(186, 230, 253, 0.85), rgba(191, 219, 254, 0.85));
+      transform: translateX(-50%) rotate(-1.5deg);
+    }
+
+    /* Keyframe Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
+    }
+
+    @keyframes cloudDrift {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(calc(100vw + 220px)); }
+    }
+
+    @keyframes sunSpin {
+      0% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(180deg) scale(1.05); }
+      100% { transform: rotate(360deg) scale(1); }
+    }
+
+    @keyframes butterflyFlutter {
+      0%, 100% { transform: translate(0, 0) rotate(-6deg) scaleX(1); }
+      25% { transform: translate(18px, -14px) rotate(8deg) scaleX(0.75); }
+      50% { transform: translate(36px, -4px) rotate(-4deg) scaleX(1); }
+      75% { transform: translate(18px, 10px) rotate(6deg) scaleX(0.78); }
+    }
+
+    @keyframes birdGlide {
+      0% { transform: translateX(-100px) translateY(0px); }
+      25% { transform: translateX(25vw) translateY(-18px); }
+      50% { transform: translateX(55vw) translateY(6px); }
+      75% { transform: translateX(85vw) translateY(-14px); }
+      100% { transform: translateX(calc(100vw + 120px)) translateY(0px); }
+    }
+
+    @keyframes bayamBounce {
+      0%, 100% { transform: translateY(0) scale(1, 1); }
+      30% { transform: translateY(-16px) scale(0.95, 1.06); }
+      55% { transform: translateY(0) scale(1.06, 0.94); }
+      75% { transform: translateY(-6px) scale(0.98, 1.02); }
+    }
+
+    @keyframes bayamWiggle {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: rotate(-7deg); }
+      40% { transform: rotate(7deg); }
+      60% { transform: rotate(-5deg); }
+      80% { transform: rotate(5deg); }
+    }
+
+    @keyframes bayamBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.1); }
+    }
+
+    @keyframes heartRise {
+      0% { opacity: 1; transform: translateY(0) scale(0.7); }
+      100% { opacity: 0; transform: translateY(-120px) scale(1.35); }
+    }
+
+    @keyframes pageEnter {
+      0% { opacity: 0; transform: translateY(18px) scale(0.985); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes sparklePop {
+      0% { transform: scale(0) rotate(0deg); opacity: 0; }
+      50% { transform: scale(1.25) rotate(180deg); opacity: 1; }
+      100% { transform: scale(1) rotate(360deg); opacity: 1; }
+    }
+
+    @keyframes bloomGrow {
+      0% { transform: scale(0.2) translateY(15px); opacity: 0; }
+      70% { transform: scale(1.1) translateY(-2px); opacity: 1; }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+
+    .animate-float { animation: floatSlow 4.5s ease-in-out infinite; }
+    .animate-sun { animation: sunSpin 36s linear infinite; }
+    .animate-bayam-bounce { animation: bayamBounce 1.1s ease-in-out infinite; }
+    .animate-bayam-wiggle { animation: bayamWiggle 0.75s ease-in-out infinite; }
+    .animate-blink { transform-origin: center; animation: bayamBlink 4s infinite; }
+    .animate-page { animation: pageEnter 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .animate-sparkle { animation: sparklePop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+    .animate-bloom { animation: bloomGrow 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: rgba(224, 242, 254, 0.6); }
+    ::-webkit-scrollbar-thumb { background: #93c5fd; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #60a5fa; }
+
+    /* Envelope 3D Flap */
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+    }
+
+    /* Scrapbook page flip effect */
+    .scrapbook-sheet {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+    }
+
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="paper-grain selection:bg-amber-200 selection:text-slate-800">
+
+  <!-- PERSISTENT ANIMATED SUNNY SKY BACKDROP -->
+  <div id="sky-backdrop" class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <!-- Warm Glowing Sun in Top Right -->
+    <div id="global-sun" class="absolute -top-10 -right-10 sm:top-4 sm:right-8 w-36 h-36 sm:w-48 sm:h-48 transition-all duration-1000">
+      <div class="w-full h-full rounded-full bg-yellow-200/50 blur-2xl absolute inset-0"></div>
+      <svg viewBox="0 0 200 200" class="w-full h-full animate-sun drop-shadow-[0_0_25px_rgba(250,204,21,0.65)]">
+        <g stroke="#fde047" stroke-width="6" stroke-linecap="round">
+          <line x1="100" y1="10" x2="100" y2="32" />
+          <line x1="100" y1="168" x2="100" y2="190" />
+          <line x1="10" y1="100" x2="32" y2="100" />
+          <line x1="168" y1="100" x2="190" y2="100" />
+          <line x1="36" y1="36" x2="52" y2="52" />
+          <line x1="148" y1="148" x2="164" y2="164" />
+          <line x1="164" y1="36" x2="148" y2="52" />
+          <line x1="52" y1="148" x2="36" y2="164" />
+        </g>
+        <circle cx="100" cy="100" r="52" fill="#fde047" />
+        <circle cx="100" cy="100" r="42" fill="#fef08a" />
+        <!-- Cute subtle happy sun face -->
+        <circle cx="86" cy="95" r="3.5" fill="#b45309" opacity="0.65" />
+        <circle cx="114" cy="95" r="3.5" fill="#b45309" opacity="0.65" />
+        <path d="M 90 107 Q 100 116 110 107" stroke="#b45309" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.65" />
+      </svg>
+    </div>
+
+    <!-- Drifting Fluffy Clouds -->
+    <div class="absolute top-14 left-0 opacity-90" style="animation: cloudDrift 48s linear infinite;">
+      <svg width="190" height="75" viewBox="0 0 190 75" fill="none">
+        <path d="M35 62H155C170 62 180 51 180 38C180 26 170 16 157 16C153 6 142 0 130 0C117 0 106 7 102 18C97 14 91 12 84 12C69 12 57 23 55 37C42 38 32 48 32 60C32 61 33 62 35 62Z" fill="#ffffff" fill-opacity="0.92"/>
+      </svg>
+    </div>
+    <div class="absolute top-36 left-0 opacity-75" style="animation: cloudDrift 64s linear infinite; animation-delay: -22s;">
+      <svg width="150" height="60" viewBox="0 0 190 75" fill="none">
+        <path d="M35 62H155C170 62 180 51 180 38C180 26 170 16 157 16C153 6 142 0 130 0C117 0 106 7 102 18C97 14 91 12 84 12C69 12 57 23 55 37C42 38 32 48 32 60C32 61 33 62 35 62Z" fill="#ffffff" fill-opacity="0.88"/>
+      </svg>
+    </div>
+    <div class="absolute bottom-24 left-0 opacity-65" style="animation: cloudDrift 55s linear infinite; animation-delay: -38s;">
+      <svg width="210" height="80" viewBox="0 0 190 75" fill="none">
+        <path d="M35 62H155C170 62 180 51 180 38C180 26 170 16 157 16C153 6 142 0 130 0C117 0 106 7 102 18C97 14 91 12 84 12C69 12 57 23 55 37C42 38 32 48 32 60C32 61 33 62 35 62Z" fill="#ffffff" fill-opacity="0.8"/>
+      </svg>
+    </div>
+
+    <!-- Gliding Birds -->
+    <div class="absolute top-28 left-0 opacity-60" style="animation: birdGlide 32s linear infinite; animation-delay: -6s;">
+      <svg width="46" height="22" viewBox="0 0 46 22" fill="none">
+        <path d="M2 14 Q 12 3 22 13 Q 32 3 44 14" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+    <div class="absolute top-44 left-0 opacity-45" style="animation: birdGlide 39s linear infinite; animation-delay: -19s;">
+      <svg width="34" height="18" viewBox="0 0 46 22" fill="none">
+        <path d="M2 14 Q 12 3 22 13 Q 32 3 44 14" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+
+    <!-- Fluttering Butterflies -->
+    <div class="absolute top-1/4 left-8 sm:left-16" style="animation: butterflyFlutter 7s ease-in-out infinite;">
+      <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+        <path d="M20 20 C10 8, 2 14, 8 23 C12 28, 18 24, 20 20 Z" fill="#fbcfe8" stroke="#f472b6" stroke-width="1.5"/>
+        <path d="M20 20 C30 8, 38 14, 32 23 C28 28, 22 24, 20 20 Z" fill="#fbcfe8" stroke="#f472b6" stroke-width="1.5"/>
+        <path d="M20 21 C12 24, 9 32, 15 34 C19 35, 20 27, 20 21 Z" fill="#e9d5ff" stroke="#c084fc" stroke-width="1.3"/>
+        <path d="M20 21 C28 24, 31 32, 25 34 C21 35, 20 27, 20 21 Z" fill="#e9d5ff" stroke="#c084fc" stroke-width="1.3"/>
+        <line x1="20" y1="14" x2="20" y2="30" stroke="#78350f" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="absolute bottom-1/3 right-8 sm:right-20" style="animation: butterflyFlutter 8.5s ease-in-out infinite; animation-delay: -3s;">
+      <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+        <path d="M20 20 C10 8, 2 14, 8 23 C12 28, 18 24, 20 20 Z" fill="#fef08a" stroke="#facc15" stroke-width="1.5"/>
+        <path d="M20 20 C30 8, 38 14, 32 23 C28 28, 22 24, 20 20 Z" fill="#fef08a" stroke="#facc15" stroke-width="1.5"/>
+        <path d="M20 21 C12 24, 9 32, 15 34 C19 35, 20 27, 20 21 Z" fill="#bae6fd" stroke="#38bdf8" stroke-width="1.3"/>
+        <path d="M20 21 C28 24, 31 32, 25 34 C21 35, 20 27, 20 21 Z" fill="#bae6fd" stroke="#38bdf8" stroke-width="1.3"/>
+        <line x1="20" y1="14" x2="20" y2="30" stroke="#78350f" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Rolling Pastel Meadow Hills at Bottom -->
+    <svg class="fixed bottom-0 left-0 w-full h-24 sm:h-32 pointer-events-none" viewBox="0 0 1440 160" preserveAspectRatio="none">
+      <path d="M0,90 C320,30 640,140 980,75 C1200,35 1350,70 1440,85 L1440,160 L0,160 Z" fill="#dcfce7" opacity="0.75"/>
+      <path d="M0,115 C380,155 780,65 1180,110 C1320,125 1400,115 1440,110 L1440,160 L0,160 Z" fill="#bbf7d0" opacity="0.85"/>
+    </svg>
+  </div>
+
+  <!-- FLOATING HEART BURST LAYER -->
+  <div id="floating-effects-layer" class="fixed inset-0 pointer-events-none z-50 overflow-hidden"></div>
+
+  <!-- TOP NAVIGATION & STORYBOOK PROGRESS BAR -->
+  <header id="top-nav" class="sticky top-0 z-40 px-3 pt-3 pb-2 transition-all duration-300">
+    <div class="max-w-5xl mx-auto bg-white/85 backdrop-blur-md border border-white/90 rounded-2xl shadow-sm px-3 py-2 sm:px-5 sm:py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <!-- Title & Chapter Indicator -->
+        <div class="flex items-center gap-2.5">
+          <button onclick="goToChapter(0)" class="flex items-center gap-1.5 text-left group focus:outline-none" title="Back to Cover">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-amber-100 text-amber-600 font-bold text-base shadow-inner group-hover:scale-105 transition-transform">☀️</span>
+            <div>
+              <p class="text-xs font-bold tracking-wider uppercase text-sky-600 leading-none">2027 Storybook</p>
+              <p id="nav-chapter-label" class="text-sm font-bold text-slate-700 leading-tight">Welcome, Mas Dipta</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Chapter Quick-Jump Dropdown + Soundtrack Mini Bar -->
+        <div class="flex items-center gap-2">
+          <!-- Chapter Selector -->
+          <select id="chapter-select" aria-label="Jump to Chapter" onchange="goToChapter(parseInt(this.value, 10))"
+            class="text-xs sm:text-sm font-semibold bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 rounded-xl px-2.5 py-1.5 cursor-pointer focus:outline-none focus:ring-2 focus:ring-sky-300 max-w-[145px] sm:max-w-[210px]">
+            <option value="0">0. Opening</option>
+            <option value="1">Ch 1: Last Page of 2026</option>
+            <option value="2">Ch 2: Still My Favorite</option>
+            <option value="3">Ch 3: Our Scrapbook</option>
+            <option value="4">Ch 4: Bayam's World</option>
+            <option value="5">Ch 5: Letter from Bayam</option>
+            <option value="6">Ch 6: Catch Happiness!</option>
+            <option value="7">Ch 7: For Your Hard Days</option>
+            <option value="8">Ch 8: 2027 Wish List</option>
+            <option value="9">Ch 9: Hello, 2027!</option>
+            <option value="10">Final: Still You, Still Us</option>
+          </select>
+
+          <!-- Soundtrack Toggle Button -->
+          <button id="music-toggle-btn" onclick="toggleMusic()"
+            class="flex items-center gap-1.5 bg-gradient-to-r from-pink-100 to-purple-100 hover:from-pink-200 hover:to-purple-200 text-slate-700 border border-pink-200 rounded-xl px-2.5 py-1.5 text-xs sm:text-sm font-semibold shadow-sm transition-all"
+            title="Play/Pause Gentle 'About You' Inspired Ambience">
+            <span id="music-icon">🎵</span>
+            <span id="music-status-text" class="hidden sm:inline">Play Music</span>
+          </button>
+
+          <!-- Sound Settings Popover Trigger -->
+          <button onclick="toggleAudioDrawer()" aria-label="Soundtrack Settings"
+            class="p-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 text-xs font-bold"
+            title="Soundtrack Info & Volume">
+            🎚️
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="mt-2 w-full bg-sky-100/90 h-1.5 rounded-full overflow-hidden">
+        <div id="story-progress-bar" class="h-full bg-gradient-to-r from-sky-400 via-pink-300 to-amber-400 rounded-full transition-all duration-500" style="width: 9%;"></div>
+      </div>
+
+      <!-- Expandable Soundtrack Drawer ("About You" — The 1975) -->
+      <div id="audio-drawer" class="hidden mt-2.5 pt-2.5 border-t border-sky-100 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs">
+        <div class="flex items-center gap-2">
+          <span class="px-2 py-0.5 rounded-full bg-purple-100 text-purple-700 font-bold">OST</span>
+          <span class="font-semibold text-slate-700">"About You" — The 1975</span>
+          <a href="https://open.spotify.com/track/1fDFHXcykq4iw8Gg7s5hG9" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-100 hover:bg-emerald-200 text-emerald-800 font-bold transition-colors">
+            Listen Official ↗
+          </a>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="text-slate-500 font-medium">Dreamy Piano Ambience:</span>
+          <input id="volume-slider" type="range" min="0" max="100" value="45" oninput="updateVolume(this.value)"
+            class="w-24 accent-sky-500 cursor-pointer" aria-label="Music Volume" />
+          <button id="mute-btn" onclick="toggleMute()" class="px-2 py-0.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold">
+            Mute
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN STORYBOOK CONTAINER -->
+  <main id="storybook-stage" class="relative z-10 max-w-4xl mx-auto px-4 pt-4 pb-24 sm:px-6 sm:pt-6">
+    <!-- Chapter content is dynamically rendered & animated here -->
+  </main>
+
+  <!-- BOTTOM CHAPTER STEPPER BAR -->
+  <footer id="bottom-nav" class="fixed bottom-3 left-0 right-0 z-30 px-4 pointer-events-none">
+    <div class="max-w-md mx-auto flex items-center justify-between bg-white/90 backdrop-blur-md border border-white rounded-full shadow-lg px-3 py-1.5 pointer-events-auto">
+      <button id="prev-chapter-btn" onclick="prevChapter()"
+        class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-slate-600 hover:bg-sky-50 disabled:opacity-35 disabled:pointer-events-none transition-all">
+        ← Back
+      </button>
+      <span id="page-fraction" class="text-xs font-bold text-sky-700 tracking-wide">Cover • 2027</span>
+      <button id="next-chapter-btn" onclick="nextChapter()"
+        class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-sky-400 to-blue-500 text-white shadow-sm hover:brightness-105 disabled:opacity-35 disabled:pointer-events-none transition-all">
+        Next →
+      </button>
+    </div>
+  </footer>
+
+  <!-- TOAST / MESSAGE BOX (NO ALERT()) -->
+  <div id="story-toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform translate-y-2">
+    <div id="story-toast-text" class="bg-slate-800/90 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full shadow-xl backdrop-blur-sm text-center"></div>
+  </div>
+
+  <script>
+    /* ==========================================================================
+       1. GLOBAL STATE & STORY DATA
+       ========================================================================== */
+    const state = {
+      currentChapter: 0,
+      totalChapters: 11, // 0 (Opening) to 10 (Final Chapter)
+      openingEnvelopeOpened: false,
+      calendarYear: 2026,
+      revealedCalendarStickers: {},
+      mainLetterOpened: false,
+      scrapbookOpen: false,
+      scrapbookPage: 0, // 0..4
+      scrapbookRevealed: {},
+      bayamAction: 'idle', // 'idle' | 'eat' | 'peek' | 'sleep' | 'play'
+      bayamSpeech: "papa, bayam di sini! klik benda di sekitar bayam ya~",
+      bayamLetterOpened: false,
+      sunshineSent: false,
+      wishlistChecked: {},
+      giftBoxOpened: false,
+      forceCelebration: false,
+      gameHighScore: 0,
+      badgeUnlocked: false,
+      sfxEnabled: true
+    };
+
+    const CHAPTER_TITLES = [
+      "Welcome, Mas Dipta",
+      "Ch 1 • The Last Page of 2026",
+      "Ch 2 • Still My Favorite Person",
+      "Ch 3 • Our Little Scrapbook",
+      "Ch 4 • Bayam's Little World",
+      "Ch 5 • A Letter from Bayam",
+      "Ch 6 • Catch the Happiness!",
+      "Ch 7 • For Your Hard Days",
+      "Ch 8 • Our 2027 Wish List",
+      "Ch 9 • Hello, 2027!",
+      "Final • Still You, Still Us"
+    ];
+
+    /* ==========================================================================
+       2. WEB AUDIO API — DREAMY "ABOUT YOU" INSPIRED SYNTH & CUTE SFX
+       (Zero external audio URLs; starts strictly on user interaction)
+       ========================================================================== */
+    const soundEngine = {
+      ctx: null,
+      isPlaying: false,
+      isMuted: false,
+      volume: 0.45,
+      masterGain: null,
+      loopTimer: null,
+      step: 0,
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          this.ctx = new AudioCtx();
+          this.masterGain = this.ctx.createGain();
+          this.masterGain.gain.value = this.isMuted ? 0 : this.volume * 0.28;
+          this.masterGain.connect(this.ctx.destination);
+        }
+        if (this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      },
+
+      // Warm dreamy progression inspired by nostalgic shoegaze/dream-pop ballad ("About You" vibe: Dmaj7 - Bm7 - Gmaj7 - A6)
+      playPadChord(freqs, duration = 3.6) {
+        if (!this.ctx || !this.isPlaying) return;
+        const now = this.ctx.currentTime;
+
+        freqs.forEach((freq, idx) => {
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          const filter = this.ctx.createBiquadFilter();
+
+          osc.type = idx % 2 === 0 ? 'sine' : 'triangle';
+          osc.frequency.setValueAtTime(freq, now);
+
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(780, now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.linearRampToValueAtTime(0.11 / freqs.length, now + 0.9);
+          gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+          osc.connect(filter);
+          filter.connect(gain);
+          gain.connect(this.masterGain);
+
+          osc.start(now);
+          osc.stop(now + duration + 0.1);
+        });
+
+        // Delicate bell-like melody note on top
+        const melodyNotes = [587.33, 659.25, 739.99, 659.25, 587.33, 493.88, 554.37, 659.25];
+        const noteFreq = melodyNotes[this.step % melodyNotes.length];
+        const bellOsc = this.ctx.createOscillator();
+        const bellGain = this.ctx.createGain();
+        bellOsc.type = 'sine';
+        bellOsc.frequency.setValueAtTime(noteFreq, now + 0.4);
+        bellGain.gain.setValueAtTime(0.0001, now + 0.4);
+        bellGain.gain.linearRampToValueAtTime(0.045, now + 0.55);
+        bellGain.gain.exponentialRampToValueAtTime(0.0005, now + 2.8);
+        bellOsc.connect(bellGain);
+        bellGain.connect(this.masterGain);
+        bellOsc.start(now + 0.4);
+        bellOsc.stop(now + 2.9);
+      },
+
+      start() {
+        this.init();
+        if (this.isPlaying) return;
+        this.isPlaying = true;
+        updateMusicUI();
+
+        const chords = [
+          [293.66, 369.99, 440.00, 554.37], // Dmaj7
+          [246.94, 293.66, 369.99, 440.00], // Bm7
+          [196.00, 293.66, 369.99, 493.88], // Gmaj7
+          [220.00, 329.63, 369.99, 440.00]  // A6
+        ];
+
+        const tick = () => {
+          if (!this.isPlaying) return;
+          this.playPadChord(chords[this.step % chords.length], 3.7);
+          this.step++;
+        };
+        tick();
+        this.loopTimer = setInterval(tick, 3400);
+      },
+
+      stop() {
+        this.isPlaying = false;
+        if (this.loopTimer) clearInterval(this.loopTimer);
+        updateMusicUI();
+      },
+
+      toggle() {
+        if (this.isPlaying) this.stop();
+        else this.start();
+      },
+
+      setVolume(val) {
+        this.volume = val / 100;
+        if (this.masterGain && this.ctx) {
+          this.masterGain.gain.setValueAtTime(this.isMuted ? 0 : this.volume * 0.28, this.ctx.currentTime);
+        }
+      },
+
+      toggleMute() {
+        this.isMuted = !this.isMuted;
+        if (this.masterGain && this.ctx) {
+          this.masterGain.gain.setValueAtTime(this.isMuted ? 0 : this.volume * 0.28, this.ctx.currentTime);
+        }
+        const muteBtn = document.getElementById('mute-btn');
+        if (muteBtn) muteBtn.textContent = this.isMuted ? 'Unmute' : 'Mute';
+      },
+
+      // Cute Web Audio SFX (pop, sparkle, hamster squeak, catch)
+      playSfx(type = 'pop') {
+        if (!state.sfxEnabled) return;
+        try {
+          this.init();
+          const now = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+
+          if (type === 'pop') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(520, now);
+            osc.frequency.exponentialRampToValueAtTime(880, now + 0.11);
+            gain.gain.setValueAtTime(0.08, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+            osc.start(now);
+            osc.stop(now + 0.13);
+          } else if (type === 'sparkle') {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(784, now);
+            osc.frequency.setValueAtTime(1046.5, now + 0.07);
+            osc.frequency.setValueAtTime(1318.5, now + 0.14);
+            gain.gain.setValueAtTime(0.07, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+            osc.start(now);
+            osc.stop(now + 0.3);
+          } else if (type === 'squeak') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(950, now);
+            osc.frequency.exponentialRampToValueAtTime(1450, now + 0.08);
+            osc.frequency.exponentialRampToValueAtTime(1100, now + 0.15);
+            gain.gain.setValueAtTime(0.06, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+            osc.start(now);
+            osc.stop(now + 0.17);
+          } else if (type === 'soft') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(320, now);
+            osc.frequency.exponentialRampToValueAtTime(220, now + 0.15);
+            gain.gain.setValueAtTime(0.05, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+            osc.start(now);
+            osc.stop(now + 0.17);
+          }
+        } catch (e) {
+          // Audio blocked before interaction
+        }
+      }
+    };
+
+    function toggleMusic() {
+      soundEngine.toggle();
+    }
+
+    function toggleAudioDrawer() {
+      const drawer = document.getElementById('audio-drawer');
+      drawer.classList.toggle('hidden');
+    }
+
+    function updateVolume(val) {
+      soundEngine.setVolume(val);
+    }
+
+    function toggleMute() {
+      soundEngine.toggleMute();
+    }
+
+    function updateMusicUI() {
+      const icon = document.getElementById('music-icon');
+      const label = document.getElementById('music-status-text');
+      if (soundEngine.isPlaying) {
+        icon.textContent = '🎶';
+        label.textContent = 'Playing OST';
+      } else {
+        icon.textContent = '🎵';
+        label.textContent = 'Play Music';
+      }
+    }
+
+    /* ==========================================================================
+       3. REUSABLE SVG ILLUSTRATIONS (BAYAM, FAMILY, FLOWERS, STICKERS)
+       ========================================================================== */
+    function getBayamSVG(mood = 'happy', extraClass = '') {
+      // Moods: 'happy', 'eat', 'peek', 'sleep', 'excited'
+      const isSleeping = mood === 'sleep';
+      const isEating = mood === 'eat';
+      const isExcited = mood === 'excited';
+
+      return `
+        <svg viewBox="0 0 180 170" class="w-full h-full select-none ${extraClass}" aria-label="Bayam the cute hamster">
+          <!-- Soft ground shadow -->
+          <ellipse cx="90" cy="154" rx="48" ry="10" fill="rgba(148, 163, 184, 0.25)" />
+
+          <!-- Little Ears -->
+          <g class="${isExcited ? 'animate-bayam-wiggle' : ''}" style="transform-origin: 90px 70px;">
+            <circle cx="54" cy="48" r="18" fill="#f59e0b" stroke="#92400e" stroke-width="3" />
+            <circle cx="54" cy="48" r="10" fill="#fbcfe8" />
+            <circle cx="126" cy="48" r="18" fill="#f59e0b" stroke="#92400e" stroke-width="3" />
+            <circle cx="126" cy="48" r="10" fill="#fbcfe8" />
+          </g>
+
+          <!-- Chubby Hamster Body -->
+          <path d="M 42 105 C 38 62, 62 42, 90 42 C 118 42, 142 62, 138 105 C 142 138, 122 152, 90 152 C 58 152, 38 138, 42 105 Z"
+                fill="#fbbf24" stroke="#92400e" stroke-width="3" />
+
+          <!-- Creamy White Belly & Face Patch -->
+          <path d="M 56 112 C 56 84, 72 74, 90 74 C 108 74, 124 84, 124 112 C 124 138, 110 149, 90 149 C 70 149, 56 138, 56 112 Z"
+                fill="#fffbeb" />
+
+          <!-- Forehead Cream Stripe -->
+          <path d="M 83 44 Q 90 66 97 44" fill="#fffbeb" />
+
+          <!-- Rosy Chubby Cheeks -->
+          <ellipse cx="59" cy="94" rx="11" ry="8" fill="#f472b6" opacity="0.55" />
+          <ellipse cx="121" cy="94" rx="11" ry="8" fill="#f472b6" opacity="0.55" />
+
+          <!-- Eyes -->
+          ${isSleeping ? `
+            <path d="M 65 82 Q 72 88 79 82" stroke="#451a03" stroke-width="3" fill="none" stroke-linecap="round" />
+            <path d="M 101 82 Q 108 88 115 82" stroke="#451a03" stroke-width="3" fill="none" stroke-linecap="round" />
+          ` : `
+            <g class="animate-blink">
+              <circle cx="72" cy="80" r="6.5" fill="#291509" />
+              <circle cx="70" cy="78" r="2.2" fill="#ffffff" />
+              <circle cx="108" cy="80" r="6.5" fill="#291509" />
+              <circle cx="106" cy="78" r="2.2" fill="#ffffff" />
+            </g>
+          `}
+
+          <!-- Cute Pink Nose & Mouth -->
+          <ellipse cx="90" cy="90" rx="4.5" ry="3.2" fill="#f43f5e" />
+          ${isEating ? `
+            <ellipse cx="90" cy="99" rx="6" ry="5" fill="#fb7185" stroke="#881337" stroke-width="1.5" />
+          ` : `
+            <path d="M 83 96 Q 86.5 101 90 96 Q 93.5 101 97 96" stroke="#78350f" stroke-width="2.3" fill="none" stroke-linecap="round" />
+          `}
+
+          <!-- Whiskers -->
+          <g stroke="#92400e" stroke-width="1.8" stroke-linecap="round" opacity="0.7">
+            <line x1="34" y1="88" x2="48" y2="90" />
+            <line x1="33" y1="96" x2="48" y2="95" />
+            <line x1="132" y1="90" x2="146" y2="88" />
+            <line x1="132" y1="95" x2="147" y2="96" />
+          </g>
+
+          <!-- Little Paws -->
+          <ellipse cx="68" cy="116" rx="9" ry="7" fill="#fde68a" stroke="#92400e" stroke-width="2.2" />
+          <ellipse cx="112" cy="116" rx="9" ry="7" fill="#fde68a" stroke="#92400e" stroke-width="2.2" />
+
+          <!-- Sunflower Seed if Eating -->
+          ${isEating ? `
+            <g transform="translate(81, 104)">
+              <ellipse cx="9" cy="11" rx="7" ry="11" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+              <line x1="6" y1="3" x2="6" y2="19" stroke="#e2e8f0" stroke-width="1.4" />
+              <line x1="12" y1="3" x2="12" y2="19" stroke="#e2e8f0" stroke-width="1.4" />
+            </g>
+          ` : ''}
+
+          <!-- Little Feet -->
+          <ellipse cx="66" cy="150" rx="12" ry="6" fill="#fbcfe8" stroke="#92400e" stroke-width="2" />
+          <ellipse cx="114" cy="150" rx="12" ry="6" fill="#fbcfe8" stroke="#92400e" stroke-width="2" />
+
+          <!-- Sleeping Zzz -->
+          ${isSleeping ? `
+            <text x="132" y="42" fill="#6366f1" font-family="Quicksand, sans-serif" font-weight="700" font-size="16">z</text>
+            <text x="144" y="28" fill="#818cf8" font-family="Quicksand, sans-serif" font-weight="700" font-size="20">Z</text>
+          ` : ''}
+        </svg>
+      `;
+    }
+
+    function getFamilyIllustrationSVG() {
+      return `
+        <svg viewBox="0 0 460 250" class="w-full max-w-lg mx-auto drop-shadow-md" aria-label="Paphu, Papa Dipta, and Bayam together">
+          <!-- Soft Meadow & Sun Halo -->
+          <circle cx="230" cy="125" r="105" fill="#fef9c3" opacity="0.7" />
+          <ellipse cx="230" cy="225" rx="195" ry="18" fill="#bbf7d0" />
+
+          <!-- PAPHU (Left Boyfriend - Creator) -->
+          <g transform="translate(85, 42)">
+            <!-- Shirt -->
+            <path d="M 22 125 C 22 98, 88 98, 88 125 L 94 180 L 16 180 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="2.5" />
+            <!-- Neck & Head -->
+            <rect x="47" y="84" width="16" height="18" rx="6" fill="#fed7aa" />
+            <circle cx="55" cy="60" r="32" fill="#ffedd5" stroke="#9a3412" stroke-width="2.5" />
+            <!-- Hair -->
+            <path d="M 23 56 C 22 25, 88 25, 87 56 C 82 40, 68 38, 55 43 C 42 38, 28 42, 23 56 Z" fill="#1e293b" />
+            <!-- Eyes & Smile -->
+            <circle cx="44" cy="62" r="3.2" fill="#1e293b" />
+            <circle cx="66" cy="62" r="3.2" fill="#1e293b" />
+            <ellipse cx="38" cy="70" rx="5" ry="3" fill="#fda4af" opacity="0.6" />
+            <ellipse cx="72" cy="70" rx="5" ry="3" fill="#fda4af" opacity="0.6" />
+            <path d="M 47 72 Q 55 80 63 72" stroke="#9a3412" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <!-- Label Tag -->
+            <rect x="20" y="152" width="70" height="22" rx="11" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5" />
+            <text x="55" y="167" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="11" fill="#0369a1">Aku (Paphu)</text>
+          </g>
+
+          <!-- PAPA DIPTA (Right Boyfriend) -->
+          <g transform="translate(265, 38)">
+            <!-- Shirt -->
+            <path d="M 22 129 C 22 100, 88 100, 88 129 L 94 184 L 16 184 Z" fill="#fde047" stroke="#b45309" stroke-width="2.5" />
+            <!-- Neck & Head -->
+            <rect x="47" y="88" width="16" height="18" rx="6" fill="#fed7aa" />
+            <circle cx="55" cy="62" r="33" fill="#ffedd5" stroke="#9a3412" stroke-width="2.5" />
+            <!-- Hair -->
+            <path d="M 22 58 C 20 24, 90 24, 88 58 C 80 42, 62 36, 48 44 C 36 40, 26 46, 22 58 Z" fill="#0f172a" />
+            <!-- Eyes & Warm Smile -->
+            <circle cx="44" cy="64" r="3.2" fill="#1e293b" />
+            <circle cx="66" cy="64" r="3.2" fill="#1e293b" />
+            <ellipse cx="38" cy="72" rx="5" ry="3" fill="#fda4af" opacity="0.6" />
+            <ellipse cx="72" cy="72" rx="5" ry="3" fill="#fda4af" opacity="0.6" />
+            <path d="M 46 74 Q 55 83 64 74" stroke="#9a3412" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <!-- Label Tag -->
+            <rect x="16" y="156" width="78" height="22" rx="11" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+            <text x="55" y="171" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="11" fill="#b45309">Mas Dipta</text>
+          </g>
+
+          <!-- Floating Heart Between Them -->
+          <path d="M 230 78 C 230 70, 218 66, 218 76 C 218 85, 230 93, 230 93 C 230 93, 242 85, 242 76 C 242 66, 230 70, 230 78 Z"
+                fill="#f43f5e" class="animate-float" />
+
+          <!-- BAYAM IN THE MIDDLE -->
+          <g transform="translate(185, 132) scale(0.5)">
+            ${getBayamSVG('happy')}
+          </g>
+          <rect x="197" y="212" width="66" height="20" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="230" y="226" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="11" fill="#b45309">Bayam 🐹</text>
+        </svg>
+      `;
+    }
+
+    /* ==========================================================================
+       4. FLOATING HEARTS & TOAST HELPERS
+       ========================================================================== */
+    function burstHearts(count = 12, originX = window.innerWidth / 2, originY = window.innerHeight * 0.6) {
+      const layer = document.getElementById('floating-effects-layer');
+      const icons = ['💛', '🩵', '🩷', '✨', '🌸', '🤍'];
+
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('div');
+        el.textContent = icons[i % icons.length];
+        el.style.position = 'absolute';
+        const offsetX = (Math.random() - 0.5) * 220;
+        const offsetY = (Math.random() - 0.5) * 60;
+        el.style.left = `${Math.max(20, Math.min(window.innerWidth - 40, originX + offsetX))}px`;
+        el.style.top = `${Math.max(60, Math.min(window.innerHeight - 60, originY + offsetY))}px`;
+        el.style.fontSize = `${16 + Math.random() * 14}px`;
+        el.style.animation = `heartRise ${1.2 + Math.random() * 0.9}s ease-out forwards`;
+        layer.appendChild(el);
+        setTimeout(() => el.remove(), 2200);
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('story-toast');
+      const txt = document.getElementById('story-toast-text');
+      txt.textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-2');
+      box.classList.add('opacity-100', 'translate-y-0');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-2');
+        box.classList.remove('opacity-100', 'translate-y-0');
+      }, 2800);
+    }
+
+    /* ==========================================================================
+       5. NAVIGATION CONTROLLER
+       ========================================================================== */
+    let activeGameCleanup = null;
+    let countdownInterval = null;
+
+    function goToChapter(index) {
+      if (index < 0 || index >= state.totalChapters) return;
+
+      // Cleanup mini-game or countdown timers when leaving a chapter
+      if (activeGameCleanup) {
+        activeGameCleanup();
+        activeGameCleanup = null;
+      }
+      if (countdownInterval) {
+        clearInterval(countdownInterval);
+        countdownInterval = null;
+      }
+
+      state.currentChapter = index;
+      soundEngine.playSfx('pop');
+      updateNavControls();
+      renderChapter(index);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function nextChapter() {
+      if (state.currentChapter < state.totalChapters - 1) {
+        goToChapter(state.currentChapter + 1);
+      }
+    }
+
+    function prevChapter() {
+      if (state.currentChapter > 0) {
+        goToChapter(state.currentChapter - 1);
+      }
+    }
+
+    function updateNavControls() {
+      const idx = state.currentChapter;
+      document.getElementById('nav-chapter-label').textContent = CHAPTER_TITLES[idx];
+      document.getElementById('chapter-select').value = String(idx);
+
+      const pct = Math.round(((idx + 1) / state.totalChapters) * 100);
+      document.getElementById('story-progress-bar').style.width = `${pct}%`;
+
+      document.getElementById('prev-chapter-btn').disabled = idx === 0;
+      document.getElementById('next-chapter-btn').disabled = idx === state.totalChapters - 1;
+      document.getElementById('page-fraction').textContent =
+        idx === 0 ? 'Cover • 2027' : idx === 10 ? 'Final Page' : `Chapter ${idx} of 9`;
+    }
+
+    /* ==========================================================================
+       6. CHAPTER RENDERERS (0 THROUGH 10)
+       ========================================================================== */
+    function renderChapter(idx) {
+      const stage = document.getElementById('storybook-stage');
+      switch (idx) {
+        case 0: stage.innerHTML = renderOpening(); break;
+        case 1: stage.innerHTML = renderChapterOne(); break;
+        case 2: stage.innerHTML = renderChapterTwo(); break;
+        case 3: stage.innerHTML = renderChapterThree(); break;
+        case 4: stage.innerHTML = renderChapterFour(); break;
+        case 5: stage.innerHTML = renderChapterFive(); break;
+        case 6:
+          stage.innerHTML = renderChapterSix();
+          initCatchHappinessGame();
+          break;
+        case 7: stage.innerHTML = renderChapterSeven(); break;
+        case 8: stage.innerHTML = renderChapterEight(); break;
+        case 9:
+          stage.innerHTML = renderChapterNine();
+          initNewYearCountdown();
+          break;
+        case 10: stage.innerHTML = renderFinalChapter(); break;
+      }
+    }
+
+    /* --------------------------------------------------------------------------
+       0. OPENING — WELCOME TO OUR LITTLE WORLD
+       -------------------------------------------------------------------------- */
+    function renderOpening() {
+      return `
+        <section class="animate-page relative min-h-[78vh] flex flex-col items-center justify-center text-center py-6">
+          <div class="storybook-card washi-tape rounded-[2rem] p-6 sm:p-10 max-w-2xl w-full relative overflow-visible">
+            <!-- Decorative Ribbon Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100/90 border border-amber-200 text-amber-800 text-xs sm:text-sm font-bold mb-5 shadow-sm">
+              <span>✨</span>
+              <span>A Special New Year 2027 Gift</span>
+              <span>✨</span>
+            </div>
+
+            <!-- Main Storybook Title -->
+            <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-800 mb-2">
+              A BRIGHTER YEAR, <span class="text-sky-600">STILL US</span>
+            </h1>
+            <p class="font-hand text-2xl sm:text-3xl text-amber-600 mb-6">
+              an interactive new year storybook for my favorite person
+            </p>
+
+            <!-- Interactive Envelope with Wax Seal & Ribbon -->
+            <div class="relative mx-auto w-64 sm:w-72 h-44 my-4 cursor-pointer group" onclick="triggerOpeningAction(event)">
+              <div id="opening-envelope" class="${state.openingEnvelopeOpened ? 'envelope-open' : ''} relative w-full h-full rounded-2xl bg-gradient-to-br from-pink-100 via-rose-50 to-amber-50 border-2 border-pink-200 shadow-lg flex flex-col items-center justify-center p-4 transition-transform group-hover:scale-[1.02]">
+                <!-- Ribbon Cross -->
+                <div class="absolute inset-y-0 left-1/2 -translate-x-1/2 w-6 bg-pink-200/75 pointer-events-none"></div>
+                <div class="absolute inset-x-0 top-1/2 -translate-y-1/2 h-6 bg-pink-200/75 pointer-events-none"></div>
+
+                <!-- Top Flap -->
+                <div class="envelope-flap absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-pink-200 to-pink-100 rounded-t-2xl border-b border-pink-300 z-10 flex items-end justify-center pb-2">
+                  <!-- Gold Heart Seal -->
+                  <div class="w-11 h-11 rounded-full bg-gradient-to-br from-amber-300 to-amber-500 border-2 border-white shadow-md flex items-center justify-center text-white text-lg font-bold">
+                    💛
+                  </div>
+                </div>
+
+                <!-- Inside Peek Card -->
+                <div class="relative z-0 mt-8 bg-white/95 rounded-xl px-4 py-2.5 border border-amber-100 shadow-sm">
+                  <p class="font-hand text-xl text-slate-700 font-bold">For Mas Dipta 💌</p>
+                  <p class="text-[11px] text-slate-500 font-semibold">From someone who loves you</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Greeting Dialogue -->
+            <div class="space-y-2 mt-6 mb-7">
+              <p class="text-xl sm:text-2xl font-bold text-slate-800">"hey, mas dipta!"</p>
+              <p class="text-base sm:text-lg text-slate-600 font-medium">someone made a little world just for you.</p>
+              <p class="text-base sm:text-lg text-sky-700 font-bold">ready to explore our next chapter?</p>
+            </div>
+
+            <!-- Primary CTA Button -->
+            <button onclick="triggerOpeningAction(event)"
+              class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-500 hover:to-yellow-500 text-slate-900 font-bold text-base sm:text-lg shadow-[0_10px_25px_-5px_rgba(245,158,11,0.5)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
+              <span>let's go, sayang!</span>
+              <span class="text-xl">☀️</span>
+            </button>
+
+            <p class="mt-4 text-xs text-slate-400 font-medium">
+              (tip: kamu juga bisa nyalain musik lembut di pojok kanan atas kapan saja 🎵)
+            </p>
+
+            <!-- Bayam Peeking from Bottom Right Corner -->
+            <div id="opening-bayam" onclick="pokeOpeningBayam(event)" title="Klik Bayam!"
+              class="w-24 h-24 sm:w-28 sm:h-28 mx-auto mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-4 cursor-pointer animate-float">
+              ${getBayamSVG('happy')}
+              <span class="block text-[11px] font-bold text-amber-800 bg-amber-100/95 border border-amber-200 rounded-full px-2 py-0.5 -mt-2 shadow-sm">
+                halo papa! 🐾
+              </span>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function pokeOpeningBayam(e) {
+      e.stopPropagation();
+      soundEngine.playSfx('squeak');
+      burstHearts(6, e.clientX, e.clientY);
+      showToast("Bayam: 'Papa! Ayo klik tombol kuningnya, Bayam udah siap!' 🐹");
+    }
+
+    function triggerOpeningAction(e) {
+      state.openingEnvelopeOpened = true;
+      const env = document.getElementById('opening-envelope');
+      const bayam = document.getElementById('opening-bayam');
+      if (env) env.classList.add('envelope-open');
+      if (bayam) bayam.classList.add('animate-bayam-bounce');
+
+      soundEngine.playSfx('sparkle');
+      if (!soundEngine.isPlaying) {
+        soundEngine.start();
+      }
+      burstHearts(18, e ? e.clientX : window.innerWidth / 2, e ? e.clientY : window.innerHeight / 2);
+
+      setTimeout(() => {
+        goToChapter(1);
+      }, 950);
+    }
+
+    /* --------------------------------------------------------------------------
+       1. CHAPTER ONE — THE LAST PAGE OF 2026
+       -------------------------------------------------------------------------- */
+    const CALENDAR_STICKERS = [
+      { id: 's1', icon: '😂', label: 'First Laughs', note: 'Terima kasih sudah jadi alasan aku ketawa paling lepas tahun ini, Mas.' },
+      { id: 's2', icon: '🌙', label: 'Late Night Talks', note: 'Obrolan kecil sebelum tidur sama kamu selalu jadi bagian favoritku.' },
+      { id: 's3', icon: '☀️', label: 'Quiet Mornings', note: 'Hal sederhana kayak sapaan pagi dari kamu aja udah bikin hariku tenang.' },
+      { id: 's4', icon: '🐹', label: "Bayam's Antics", note: 'Tahun ini kita makin kompak jadi Papa & Paphu buat anak bulu kecil kita!' },
+      { id: 's5', icon: '💛', label: 'Still Together', note: 'Melewati hari mudah maupun berat, aku bersyukur akhirnya tetap kita.' }
+    ];
+
+    function renderChapterOne() {
+      const is2027 = state.calendarYear === 2027;
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card washi-blue rounded-[2rem] p-6 sm:p-9 text-center relative overflow-hidden">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-sky-100 text-sky-700 text-xs font-bold uppercase tracking-wider mb-3">
+              Chapter One
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-slate-800 mb-4">THE LAST PAGE OF 2026</h2>
+
+            <!-- Storybook Narration -->
+            <div class="max-w-xl mx-auto font-serif text-base sm:text-lg text-slate-700 leading-relaxed space-y-3 bg-sky-50/70 rounded-2xl p-5 border border-sky-100">
+              <p>every year leaves something behind.</p>
+              <p>some memories make us laugh. some teach us something. some days are easier than others.</p>
+              <p>and now, <span class="font-semibold text-sky-700">2026</span> is slowly reaching its final page.</p>
+              <p>somewhere ahead, a new chapter is waiting.</p>
+              <p class="font-semibold text-amber-700 text-lg sm:text-xl">a chapter called 2027.</p>
+            </div>
+
+            <!-- Interactive Flip Calendar with Rising Sun Behind -->
+            <div class="relative max-w-xs mx-auto my-8 pt-10">
+              <!-- Rising Sun Behind Calendar -->
+              <div class="absolute left-1/2 -translate-x-1/2 transition-all duration-700 ${is2027 ? 'top-0 scale-110 opacity-100' : 'top-8 scale-90 opacity-75'}">
+                <div class="w-28 h-28 rounded-full bg-gradient-to-t from-amber-300 to-yellow-200 shadow-[0_0_35px_rgba(250,204,21,0.8)] flex items-start justify-center pt-3">
+                  <span class="text-xl">✨</span>
+                </div>
+              </div>
+
+              <!-- Calendar Body -->
+              <div onclick="flipCalendarYear()"
+                class="relative z-10 cursor-pointer rounded-3xl bg-white border-2 ${is2027 ? 'border-amber-300 shadow-[0_15px_35px_-10px_rgba(245,158,11,0.35)]' : 'border-sky-200 shadow-lg'} overflow-hidden transition-all duration-500 hover:scale-[1.03]">
+                <!-- Calendar Spiral Top -->
+                <div class="bg-gradient-to-r ${is2027 ? 'from-amber-400 to-yellow-400' : 'from-sky-400 to-blue-400'} py-2.5 px-4 flex justify-between items-center text-white font-bold text-xs uppercase tracking-widest">
+                  <span>●</span>
+                  <span>${is2027 ? 'January 1 • New Chapter' : 'December 31 • Final Page'}</span>
+                  <span>●</span>
+                </div>
+                <div class="py-7 px-4 bg-cream">
+                  <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-1">
+                    ${is2027 ? 'Welcome to' : 'Closing Year'}
+                  </p>
+                  <div class="text-5xl sm:text-6xl font-bold tracking-tight ${is2027 ? 'text-amber-500' : 'text-slate-700'} transition-colors duration-500">
+                    ${state.calendarYear}
+                  </div>
+                  <p class="mt-3 text-xs font-semibold text-sky-600">
+                    ${is2027 ? '☀️ Halaman baru siap kita tulis!' : '👆 Klik kalender untuk membalik ke 2027'}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Date / Memory Stickers -->
+            <div class="mt-6">
+              <p class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mb-3">
+                Klik stiker kenangan 2026 di bawah ini:
+              </p>
+              <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3">
+                ${CALENDAR_STICKERS.map(st => {
+                  const opened = !!state.revealedCalendarStickers[st.id];
+                  return `
+                    <button onclick="revealCalendarSticker('${st.id}')"
+                      class="px-3.5 py-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+                        opened
+                          ? 'bg-amber-50 border-amber-300 text-amber-900 shadow-sm scale-105'
+                          : 'bg-white hover:bg-pink-50 border-pink-200 text-slate-700 shadow-sm'
+                      }">
+                      <span class="text-base">${st.icon}</span>
+                      <span>${st.label}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              <!-- Revealed Sticker Message Box -->
+              <div id="calendar-sticker-display" class="mt-4 min-h-[58px] flex items-center justify-center">
+                ${renderActiveCalendarNote()}
+              </div>
+            </div>
+
+            <!-- Turn the Page Button -->
+            <div class="mt-8">
+              <button onclick="goToChapter(2)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-sky-400 to-blue-500 hover:from-sky-500 hover:to-blue-600 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>turn the page</span>
+                <span>📖</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function flipCalendarYear() {
+      state.calendarYear = state.calendarYear === 2026 ? 2027 : 2026;
+      soundEngine.playSfx('sparkle');
+      if (state.calendarYear === 2027) {
+        burstHearts(12);
+        showToast("Selamat datang di halaman 2027, Mas Sayang! ✨");
+      }
+      renderChapter(1);
+    }
+
+    function revealCalendarSticker(id) {
+      state.revealedCalendarStickers[id] = true;
+      state.lastStickerId = id;
+      soundEngine.playSfx('pop');
+      renderChapter(1);
+    }
+
+    function renderActiveCalendarNote() {
+      const id = state.lastStickerId;
+      if (!id) {
+        return `<p class="text-xs text-slate-400 italic">Pilih salah satu stiker di atas untuk membuka pesan kecil...</p>`;
+      }
+      const item = CALENDAR_STICKERS.find(s => s.id === id);
+      return `
+        <div class="animate-sparkle bg-gradient-to-r from-amber-50 via-yellow-50 to-pink-50 border border-amber-200 rounded-2xl px-4 py-3 max-w-md mx-auto shadow-sm">
+          <p class="text-xs font-bold text-amber-700 mb-0.5">${item.icon} ${item.label}</p>
+          <p class="text-sm text-slate-700 font-medium">"${item.note}"</p>
+        </div>
+      `;
+    }
+
+    /* --------------------------------------------------------------------------
+       2. CHAPTER TWO — STILL MY FAVORITE PERSON (MAIN HEARTFELT LETTER)
+       -------------------------------------------------------------------------- */
+    function renderChapterTwo() {
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card washi-yellow rounded-[2rem] p-6 sm:p-10 relative">
+            <div class="text-center mb-6">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-pink-100 text-pink-700 text-xs font-bold uppercase tracking-wider mb-2">
+                Chapter Two
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">STILL MY FAVORITE PERSON</h2>
+              <p class="text-sm text-slate-500 mt-1">Sebuah surat kecil yang aku simpan di dalam saku scrapbook ini buat kamu.</p>
+            </div>
+
+            <!-- Scrapbook Pocket & Envelope Container -->
+            ${!state.mainLetterOpened ? `
+              <div class="max-w-md mx-auto my-6">
+                <div onclick="openMainLetter(event)"
+                  class="cursor-pointer group relative rounded-3xl bg-gradient-to-b from-amber-50 to-pink-50 border-2 border-dashed border-amber-300 p-7 text-center shadow-md hover:shadow-xl transition-all hover:-translate-y-1">
+                  <!-- Decorative Stamps -->
+                  <div class="flex justify-between items-center text-xs font-bold text-amber-700/70 mb-4">
+                    <span class="px-2.5 py-0.5 border border-amber-300 rounded-md rotate-[-4deg]">AIR MAIL • 2027</span>
+                    <span class="px-2.5 py-0.5 border border-pink-300 text-pink-600 rounded-md rotate-[3deg]">FOR MAS DIPTA</span>
+                  </div>
+
+                  <div class="w-20 h-20 mx-auto rounded-full bg-white border-2 border-pink-200 flex items-center justify-center text-4xl shadow-sm group-hover:scale-110 transition-transform">
+                    💌
+                  </div>
+                  <h3 class="font-hand text-3xl font-bold text-slate-800 mt-4">Untuk Mas Dipta tersayang</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1">Klik amplop ini untuk membuka dan membaca suratnya</p>
+
+                  <div class="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-pink-400 group-hover:bg-pink-500 text-white text-xs sm:text-sm font-bold shadow-sm">
+                    <span>Buka Surat dari Aku</span>
+                    <span>✨</span>
+                  </div>
+                </div>
+              </div>
+            ` : `
+              <!-- Unfolded Personal Letter -->
+              <article class="animate-page max-w-2xl mx-auto bg-[#fffef9] border-2 border-amber-200/80 rounded-3xl p-6 sm:p-9 shadow-inner relative">
+                <!-- Decorative Paper Clip -->
+                <div class="absolute -top-3 right-8 text-2xl rotate-12 select-none" aria-hidden="true">📎</div>
+
+                <div class="flex items-center justify-between border-b border-amber-100 pb-3 mb-5">
+                  <span class="font-hand text-2xl sm:text-3xl font-bold text-amber-700">Hai, Mas Sayang...</span>
+                  <span class="text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800">Akhir 2026 → 2027</span>
+                </div>
+
+                <div class="font-serif text-slate-700 text-base sm:text-[17px] leading-relaxed space-y-4">
+                  <p>
+                    Selamat tahun baru ya, Mas Dipta. Rasanya baru kemarin kita ngelewatin banyak hal bareng, dan sekarang kita udah berdiri di ujung tahun 2026, siap melangkah masuk ke tahun 2027 sama-sama lagi.
+                  </p>
+
+                  <p>
+                    Kalau aku kilas balik ke belakang, hal yang paling sering bikin aku bersyukur adalah kenyataan bahwa aku pernah ketemu kamu—dan sampai hari ini, kita masih bareng. Di tengah dunia yang kadang ribut dan capek, punya kamu di sisi aku selalu jadi tempat pulang paling nyaman.
+                  </p>
+
+                  <p>
+                    Aku bangga banget sama kamu, Mas. Bukan cuma karena hal-hal besar yang kamu capai, tapi juga karena cara kamu bertahan, cara kamu peduli, dan betapa tulusnya kamu jadi diri kamu sendiri. Kamu itu spesial banget buat aku, lebih dari yang mungkin sering aku ucapin.
+                  </p>
+
+                  <p>
+                    Aku selalu menghargai hal-hal paling kecil yang kamu lakuin. Dari perhatian-perhatian sederhana kamu, cara kamu dengerin cerita aku, sampai waktu yang kamu luangin buat kita meski kamu sendiri lagi capek. Kehadiran kamu beneran berarti banget di hidup aku.
+                  </p>
+
+                  <!-- Funny Jealousy Paragraph -->
+                  <div class="my-5 rounded-2xl bg-amber-50/90 border border-amber-200 p-4 sm:p-5 font-sans text-slate-700 relative">
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-200/70 px-2.5 py-0.5 rounded-full mb-2">
+                      🐹 Pengakuan Jujur (Jangan Ketawa)
+                    </span>
+                    <p class="text-sm sm:text-base leading-relaxed">
+                      Jujur, aku kadang cemburu sama Bayam. Bayam tinggal jadi hamster lucu, langsung disayang Papa. Aku harus gimana lagi coba? Kayaknya aku harus ikut-ikutan masuk kandang biar diperhatiin juga. Tapi ya gimana, aku juga sayang sama anak kecil itu.
+                    </p>
+                  </div>
+
+                  <p>
+                    Di tahun 2027 nanti, aku berharap kita bisa bikin lebih banyak lagi kenangan bareng. Aku pengen kita terus tumbuh, makin saling ngerti satu sama lain, dan tetap jadi tim yang kompak—baik buat hubungan kita maupun buat ngerawat si gembul Bayam.
+                  </p>
+
+                  <p class="font-semibold text-slate-800 bg-sky-50 border-l-4 border-sky-400 pl-4 py-2 rounded-r-xl">
+                    "Kalau ada satu hal yang aku harapkan di tahun baru ini, aku cuma ingin masih punya banyak kesempatan buat menjalani hari-hari berikutnya sama kamu."
+                  </p>
+                </div>
+
+                <div class="mt-7 pt-4 border-t border-amber-100 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-hand text-2xl font-bold text-slate-800">Dengan penuh sayang,</p>
+                    <p class="text-sm font-bold text-sky-700">Aku (Paphu-nya Bayam) 🩵</p>
+                  </div>
+                  <button onclick="closeMainLetter()"
+                    class="text-xs font-bold px-3.5 py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors cursor-pointer">
+                    Lipat Surat Lagi ✉️
+                  </button>
+                </div>
+              </article>
+            `}
+
+            <div class="mt-8 text-center">
+              <button onclick="goToChapter(3)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-pink-400 to-rose-400 hover:from-pink-500 hover:to-rose-500 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Buka Scrapbook Kita</span>
+                <span>📒</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function openMainLetter(e) {
+      state.mainLetterOpened = true;
+      soundEngine.playSfx('sparkle');
+      burstHearts(14, e ? e.clientX : window.innerWidth / 2, e ? e.clientY : window.innerHeight / 2);
+      renderChapter(2);
+    }
+
+    function closeMainLetter() {
+      state.mainLetterOpened = false;
+      soundEngine.playSfx('soft');
+      renderChapter(2);
+    }
+
+    /* --------------------------------------------------------------------------
+       3. CHAPTER THREE — OUR LITTLE SCRAPBOOK (5 INTERACTIVE PAGES)
+       -------------------------------------------------------------------------- */
+    function renderChapterThree() {
+      return `
+        <section class="animate-page space-y-6">
+          <div class="text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-purple-100 text-purple-700 text-xs font-bold uppercase tracking-wider mb-2">
+              Chapter Three
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">OUR LITTLE SCRAPBOOK</h2>
+            <p class="text-sm text-slate-600 mt-1">Buku kenangan kecil buatan tangan khusus buat Mas Dipta.</p>
+          </div>
+
+          ${!state.scrapbookOpen ? `
+            <!-- CLOSED HANDMADE SCRAPBOOK COVER -->
+            <div class="max-w-md mx-auto my-6">
+              <div onclick="openScrapbook()"
+                class="cursor-pointer group relative rounded-r-3xl rounded-l-xl bg-gradient-to-br from-amber-100 via-orange-50 to-pink-100 border-4 border-amber-300/90 p-7 sm:p-9 shadow-[12px_16px_35px_rgba(146,64,14,0.18)] hover:scale-[1.02] transition-all">
+                <!-- Book Spine on Left -->
+                <div class="absolute inset-y-0 left-0 w-6 bg-gradient-to-r from-amber-400/70 to-amber-200/40 border-r border-amber-300 rounded-l-lg"></div>
+                <!-- Bookmark Ribbon -->
+                <div class="absolute -bottom-4 right-10 w-7 h-12 bg-rose-400 rounded-b-lg shadow-md flex items-end justify-center pb-1 text-white text-xs">
+                  ♥
+                </div>
+
+                <div class="pl-4 text-center space-y-4">
+                  <div class="inline-block px-3 py-1 rounded-full bg-white/90 border border-amber-300 text-[11px] font-bold text-amber-800 tracking-widest uppercase">
+                    Handmade Edition • 2026–2027
+                  </div>
+
+                  <!-- Framed Scrapbook Emblem -->
+                  <div class="bg-white/90 border-2 border-dashed border-pink-300 rounded-2xl p-5 shadow-inner">
+                    <div class="text-4xl mb-2">📔✨🐹</div>
+                    <h3 class="font-hand text-3xl sm:text-4xl font-bold text-slate-800">Our Little Universe</h3>
+                    <p class="text-xs font-bold text-sky-700 mt-1">Papa • Paphu • Bayam</p>
+                  </div>
+
+                  <p class="text-xs sm:text-sm text-slate-600 font-medium">
+                    Di dalamnya ada 5 halaman penuh stiker, catatan lipat, dan rahasia kecil.
+                  </p>
+
+                  <div class="pt-2">
+                    <span class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-amber-400 group-hover:bg-amber-500 text-slate-900 font-bold text-sm shadow-sm">
+                      <span>Klik untuk Buka Buku</span>
+                      <span>📖</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ` : `
+            <!-- OPEN SCRAPBOOK INTERIOR -->
+            <div class="animate-page max-w-3xl mx-auto">
+              <div class="scrapbook-sheet bg-[#fffdf7] border-4 border-amber-200 rounded-[2rem] p-5 sm:p-8 shadow-xl relative">
+                <!-- Top Scrapbook Controls -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-dashed border-amber-200">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">
+                      Page ${state.scrapbookPage + 1} of 5
+                    </span>
+                    <span class="text-xs text-slate-400 hidden sm:inline">Klik stiker & catatan lipat di halaman!</span>
+                  </div>
+                  <button onclick="closeScrapbook()"
+                    class="px-3.5 py-1.5 rounded-full bg-rose-100 hover:bg-rose-200 text-rose-700 text-xs font-bold transition-colors cursor-pointer">
+                    Tutup Scrapbook 📕
+                  </button>
+                </div>
+
+                <!-- Dynamic Page Content -->
+                <div class="min-h-[340px]">
+                  ${renderScrapbookPageContent(state.scrapbookPage)}
+                </div>
+
+                <!-- Page Flipper Footer -->
+                <div class="mt-6 pt-4 border-t border-amber-100 flex items-center justify-between">
+                  <button onclick="flipScrapbookPage(-1)" ${state.scrapbookPage === 0 ? 'disabled' : ''}
+                    class="px-4 py-2 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-800 font-bold text-xs sm:text-sm disabled:opacity-35 cursor-pointer">
+                    ← Halaman Sebelumnya
+                  </button>
+
+                  <!-- Page Dots -->
+                  <div class="flex gap-1.5">
+                    ${[0, 1, 2, 3, 4].map(p => `
+                      <button onclick="setScrapbookPage(${p})" aria-label="Page ${p + 1}"
+                        class="w-2.5 h-2.5 rounded-full transition-all cursor-pointer ${state.scrapbookPage === p ? 'bg-amber-500 w-6' : 'bg-amber-200'}">
+                      </button>
+                    `).join('')}
+                  </div>
+
+                  <button onclick="flipScrapbookPage(1)" ${state.scrapbookPage === 4 ? 'disabled' : ''}
+                    class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold text-xs sm:text-sm disabled:opacity-35 cursor-pointer">
+                    Balik Halaman →
+                  </button>
+                </div>
+              </div>
+            </div>
+          `}
+
+          <div class="text-center pt-2">
+            <button onclick="goToChapter(4)"
+              class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-500 hover:to-yellow-500 text-slate-900 font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+              <span>Main ke Rumah Bayam</span>
+              <span>🐹</span>
+            </button>
+          </div>
+        </section>
+      `;
+    }
+
+    function openScrapbook() {
+      state.scrapbookOpen = true;
+      soundEngine.playSfx('pop');
+      renderChapter(3);
+    }
+
+    function closeScrapbook() {
+      state.scrapbookOpen = false;
+      soundEngine.playSfx('soft');
+      renderChapter(3);
+    }
+
+    function flipScrapbookPage(delta) {
+      const next = state.scrapbookPage + delta;
+      if (next >= 0 && next <= 4) {
+        state.scrapbookPage = next;
+        soundEngine.playSfx('pop');
+        renderChapter(3);
+      }
+    }
+
+    function setScrapbookPage(idx) {
+      state.scrapbookPage = idx;
+      soundEngine.playSfx('pop');
+      renderChapter(3);
+    }
+
+    function toggleScrapReveal(key) {
+      state.scrapbookRevealed[key] = !state.scrapbookRevealed[key];
+      soundEngine.playSfx('sparkle');
+      renderChapter(3);
+    }
+
+    function renderScrapbookPageContent(pageIdx) {
+      if (pageIdx === 0) {
+        // Page 1 — little things about us
+        return `
+          <div class="space-y-5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-hand text-3xl sm:text-4xl font-bold text-sky-700">Page 1 — Little Things About Us 🩵</h3>
+              <span class="text-2xl rotate-6">🏷️</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-sky-50 border border-sky-200 rounded-2xl p-4 rotate-[-1deg] shadow-sm">
+                <p class="font-hand text-2xl font-bold text-sky-800 mb-1">1. Kenyamanan yang Gak Dibuat-buat</p>
+                <p class="text-sm text-slate-600">Sama kamu, diam pun nggak pernah terasa canggung. Ngobrol hal random pun rasanya selalu seru.</p>
+              </div>
+              <div class="bg-pink-50 border border-pink-200 rounded-2xl p-4 rotate-[1deg] shadow-sm">
+                <p class="font-hand text-2xl font-bold text-pink-800 mb-1">2. Senyum Kamu</p>
+                <p class="text-sm text-slate-600">Setiap kali kamu senyum atau ketawa kecil, rasanya capek seharian langsung ilang setengah.</p>
+              </div>
+            </div>
+
+            <!-- Interactive Sticker Reveal -->
+            <div class="bg-amber-50/80 border-2 border-dashed border-amber-300 rounded-2xl p-4 text-center">
+              <button onclick="toggleScrapReveal('p1_heart')"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-300 shadow-sm hover:scale-105 transition-transform cursor-pointer text-sm font-bold text-pink-600">
+                <span>💖 Klik Stiker Hati Rahasia</span>
+              </button>
+              ${state.scrapbookRevealed['p1_heart'] ? `
+                <p class="animate-sparkle mt-3 font-hand text-2xl text-slate-800">
+                  "Fun fact: Kamu masih orang pertama yang pengen aku kabarin kalau ada hal lucu terjadi."
+                </p>
+              ` : `<p class="mt-2 text-xs text-slate-400">Ada catatan tersembunyi di balik stiker ini~</p>`}
+            </div>
+          </div>
+        `;
+      }
+
+      if (pageIdx === 1) {
+        // Page 2 — our silly moments (with folded origami note)
+        const unfolded = !!state.scrapbookRevealed['p2_origami'];
+        return `
+          <div class="space-y-5">
+            <h3 class="font-hand text-3xl sm:text-4xl font-bold text-amber-600">Page 2 — Our Silly Moments 🤪</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
+                <span class="text-xs font-bold text-amber-700 uppercase">Observasi #1</span>
+                <p class="text-sm text-slate-700 mt-1">
+                  Kita bisa debat 15 menit cuma buat nentuin mau makan apa, terus ujung-ujungnya balik ke menu yang sama lagi.
+                </p>
+              </div>
+              <div class="bg-purple-50 border border-purple-200 rounded-2xl p-4">
+                <span class="text-xs font-bold text-purple-700 uppercase">Observasi #2</span>
+                <p class="text-sm text-slate-700 mt-1">
+                  Dua-duanya suka sok kuat, padahal kalau udah saling manja langsung luluh sendiri.
+                </p>
+              </div>
+            </div>
+
+            <!-- Interactive Folded Corner Paper Note -->
+            <div onclick="toggleScrapReveal('p2_origami')"
+              class="cursor-pointer relative bg-gradient-to-br from-sky-100 to-indigo-50 border-2 border-sky-200 rounded-2xl p-5 shadow-sm hover:shadow-md transition-all">
+              <!-- Folded corner visual -->
+              <div class="absolute top-0 right-0 w-8 h-8 bg-sky-200 rounded-bl-xl border-b border-l border-sky-300"></div>
+              <p class="text-xs font-bold uppercase tracking-wider text-sky-700">
+                ${unfolded ? '📄 Kertas Lipat Terbuka:' : '📐 Kertas Lipat (Klik untuk Buka Lipatan)'}
+              </p>
+              ${unfolded ? `
+                <p class="animate-sparkle font-hand text-2xl text-slate-800 mt-2">
+                  "Makasih udah selalu sabar ngadepin kelakuan random aku ya, Mas Sayang. Jangan bosen-bosen!"
+                </p>
+              ` : `
+                <p class="text-sm text-slate-600 mt-1 italic">Terlipat rapi dengan selotip pastel...</p>
+              `}
+            </div>
+          </div>
+        `;
+      }
+
+      if (pageIdx === 2) {
+        // Page 3 — a little jealousy (pull-out pocket coupon)
+        const pulled = !!state.scrapbookRevealed['p3_coupon'];
+        return `
+          <div class="space-y-5">
+            <h3 class="font-hand text-3xl sm:text-4xl font-bold text-rose-600">Page 3 — A Little Jealousy 🐹💢</h3>
+            <div class="bg-rose-50/80 border border-rose-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center gap-4">
+              <div class="w-24 h-24 shrink-0">
+                ${getBayamSVG('eat')}
+              </div>
+              <div class="space-y-1.5 text-sm text-slate-700">
+                <p class="font-bold text-rose-800">Laporan Persaingan Tidak Sehat:</p>
+                <p>• Bayam tidur doang → dipuji Papa gemes.</p>
+                <p>• Bayam ngunyah kuaci → dielus-elus Papa.</p>
+                <p>• Aku (Paphu) → harus bikin website dulu baru diperhatiin 😔✨</p>
+              </div>
+            </div>
+
+            <!-- Interactive Paper Pocket with Pull-out Ticket -->
+            <div class="bg-amber-100/70 border-2 border-amber-300 rounded-2xl p-4 text-center">
+              <p class="text-xs font-bold text-amber-800 uppercase mb-2">Saku Kertas Khusus Paphu</p>
+              <button onclick="toggleScrapReveal('p3_coupon')"
+                class="px-5 py-2 rounded-full bg-white hover:bg-amber-50 border border-amber-400 text-amber-900 font-bold text-xs sm:text-sm shadow-sm cursor-pointer">
+                ${pulled ? 'Simpan Kupon ke Saku' : '🎟️ Tarik Kupon dari Saku'}
+              </button>
+              ${pulled ? `
+                <div class="animate-sparkle mt-3 max-w-sm mx-auto bg-white border-2 border-dashed border-rose-400 rounded-xl p-3 shadow-md">
+                  <p class="text-[11px] font-bold uppercase text-rose-500">Official Love Voucher • 2027</p>
+                  <p class="font-hand text-2xl font-bold text-slate-800">1x Pelukan Lama dari Mas Dipta</p>
+                  <p class="text-[11px] text-slate-500">(Berlaku kapan saja, tanpa antre di belakang Bayam!)</p>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }
+
+      if (pageIdx === 3) {
+        // Page 4 — our little family
+        return `
+          <div class="space-y-4">
+            <h3 class="font-hand text-3xl sm:text-4xl font-bold text-emerald-700">Page 4 — Our Little Family 👨‍👨‍👦‍👦</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 text-center">
+                <div class="text-3xl mb-1">🌟</div>
+                <p class="font-bold text-amber-900">Papa (Mas Dipta)</p>
+                <p class="text-xs text-slate-600 mt-1">Kesayangan aku & Papa terbaik yang paling sabar.</p>
+              </div>
+              <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-4 text-center">
+                <div class="text-3xl mb-1">🩵</div>
+                <p class="font-bold text-sky-900">Paphu (Aku)</p>
+                <p class="text-xs text-slate-600 mt-1">Partner kamu yang selalu jagain kamu & Bayam.</p>
+              </div>
+              <div class="bg-pink-50 border-2 border-pink-200 rounded-2xl p-4 text-center">
+                <div class="text-3xl mb-1">🐹</div>
+                <p class="font-bold text-pink-900">Bayam</p>
+                <p class="text-xs text-slate-600 mt-1">Anak bulu bulat kita yang hobi makan & cari perhatian.</p>
+              </div>
+            </div>
+            <p class="text-center font-hand text-2xl text-slate-700 pt-2">
+              "Keluarga kecil kita mungkin sederhana, tapi hangatnya selalu cukup."
+            </p>
+          </div>
+        `;
+      }
+
+      // Page 5 — things i wish for
+      const stamps = [
+        { k: 'w1', icon: '☀️', title: 'Hari-hari Ringan', msg: 'Semoga di 2027 lebih banyak pagi yang bikin kamu senyum tenang.' },
+        { k: 'w2', icon: '🌿', title: 'Kesehatan & Kekuatan', msg: 'Semoga badan dan pikiran kamu makin sehat dan pulih pelan-pelan.' },
+        { k: 'w3', icon: '🧭', title: 'Petualangan Baru', msg: 'Semoga kita bisa jalan-jalan dan nyobain banyak tempat baru bareng.' }
+      ];
+      return `
+        <div class="space-y-5">
+          <h3 class="font-hand text-3xl sm:text-4xl font-bold text-indigo-700">Page 5 — Things I Wish For 2027 ✨</h3>
+          <p class="text-xs sm:text-sm text-slate-600">Klik perangko harapan di bawah untuk melihat doa kecilku:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            ${stamps.map(st => {
+              const open = !!state.scrapbookRevealed[st.k];
+              return `
+                <div onclick="toggleScrapReveal('${st.k}')"
+                  class="cursor-pointer rounded-2xl border-2 border-dotted ${open ? 'bg-indigo-50 border-indigo-400' : 'bg-white hover:bg-sky-50 border-sky-300'} p-4 text-center transition-all">
+                  <div class="text-3xl mb-1">${st.icon}</div>
+                  <p class="font-bold text-sm text-slate-800">${st.title}</p>
+                  ${open ? `<p class="animate-sparkle text-xs text-indigo-900 mt-2 font-medium">"${st.msg}"</p>` : `<p class="text-[11px] text-slate-400 mt-1">Klik perangko</p>`}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    /* --------------------------------------------------------------------------
+       4. CHAPTER FOUR — BAYAM'S LITTLE WORLD (INTERACTIVE PET PLAYGROUND)
+       -------------------------------------------------------------------------- */
+    function renderChapterFour() {
+      const moodMap = {
+        idle: 'happy',
+        eat: 'eat',
+        peek: 'happy',
+        sleep: 'sleep',
+        play: 'excited'
+      };
+      const animClassMap = {
+        idle: 'animate-float',
+        eat: 'animate-bayam-bounce',
+        peek: 'animate-bayam-wiggle',
+        sleep: '',
+        play: 'animate-bayam-bounce'
+      };
+      const positionClassMap = {
+        idle: 'translate-x-0 translate-y-0',
+        eat: '-translate-x-10 sm:-translate-x-20 translate-y-2',
+        peek: 'translate-x-10 sm:translate-x-20 -translate-y-2',
+        sleep: '-translate-x-6 sm:-translate-x-12 translate-y-3',
+        play: 'translate-x-8 sm:translate-x-16 translate-y-1'
+      };
+
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card washi-yellow rounded-[2rem] p-6 sm:p-9 text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+              Chapter Four
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">BAYAM'S LITTLE WORLD 🐹</h2>
+            <p class="text-sm text-slate-600 mt-1">Klik mangkuk makan, rumah kayu, selimut, mainan, atau klik Bayam langsung!</p>
+
+            <!-- Bayam's Sunny Habitat Room -->
+            <div class="mt-6 rounded-3xl bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-100 border-2 border-amber-200 p-5 sm:p-7 relative overflow-hidden shadow-inner">
+              <!-- Bayam Speech Bubble -->
+              <div class="relative z-20 max-w-sm mx-auto mb-3 bg-white border-2 border-amber-300 rounded-2xl px-4 py-2.5 shadow-md">
+                <p class="font-bold text-sm sm:text-base text-slate-800">"${state.bayamSpeech}"</p>
+                <div class="w-3 h-3 bg-white border-r-2 border-b-2 border-amber-300 rotate-45 mx-auto -mb-4 mt-1"></div>
+              </div>
+
+              <!-- Habitat Stage -->
+              <div class="relative h-52 sm:h-60 flex items-center justify-center my-2">
+                <!-- Decorative Wooden House in Background Right -->
+                <div class="absolute right-4 sm:right-12 bottom-4 opacity-90 pointer-events-none">
+                  <svg width="96" height="86" viewBox="0 0 100 90">
+                    <polygon points="50,8 8,44 92,44" fill="#fb7185" stroke="#be123c" stroke-width="2.5"/>
+                    <rect x="18" y="44" width="64" height="42" rx="6" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>
+                    <path d="M 38 86 L 38 62 A 12 12 0 0 1 62 62 L 62 86 Z" fill="#78350f"/>
+                  </svg>
+                </div>
+
+                <!-- Cozy Pastel Blanket in Background Left -->
+                <div class="absolute left-4 sm:left-12 bottom-3 opacity-90 pointer-events-none">
+                  <svg width="95" height="50" viewBox="0 0 100 50">
+                    <ellipse cx="50" cy="32" rx="44" ry="15" fill="#e9d5ff" stroke="#a855f7" stroke-width="2"/>
+                    <path d="M 14 28 Q 50 14 86 28" stroke="#fbcfe8" stroke-width="6" fill="none" stroke-linecap="round"/>
+                  </svg>
+                </div>
+
+                <!-- Interactive Animated Bayam Character -->
+                <div onclick="pokeBayamCharacter(event)"
+                  class="relative z-10 w-36 h-36 sm:w-44 sm:h-44 cursor-pointer transition-transform duration-500 ${positionClassMap[state.bayamAction]} ${animClassMap[state.bayamAction]}">
+                  ${getBayamSVG(moodMap[state.bayamAction])}
+                </div>
+              </div>
+
+              <!-- 4 Interactive Habitat Objects -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mt-4 relative z-20">
+                <button onclick="interactBayamObject('eat', event)"
+                  class="p-3 rounded-2xl bg-white/95 hover:bg-amber-100 border-2 ${state.bayamAction === 'eat' ? 'border-amber-500 ring-2 ring-amber-200' : 'border-amber-200'} shadow-sm transition-all cursor-pointer flex flex-col items-center">
+                  <span class="text-2xl mb-1">🌻</span>
+                  <span class="text-xs font-bold text-slate-800">Food Bowl</span>
+                  <span class="text-[10px] text-slate-500">Kasih kuaci</span>
+                </button>
+
+                <button onclick="interactBayamObject('peek', event)"
+                  class="p-3 rounded-2xl bg-white/95 hover:bg-rose-100 border-2 ${state.bayamAction === 'peek' ? 'border-rose-500 ring-2 ring-rose-200' : 'border-rose-200'} shadow-sm transition-all cursor-pointer flex flex-col items-center">
+                  <span class="text-2xl mb-1">🏡</span>
+                  <span class="text-xs font-bold text-slate-800">Little House</span>
+                  <span class="text-[10px] text-slate-500">Intip pintu</span>
+                </button>
+
+                <button onclick="interactBayamObject('sleep', event)"
+                  class="p-3 rounded-2xl bg-white/95 hover:bg-purple-100 border-2 ${state.bayamAction === 'sleep' ? 'border-purple-500 ring-2 ring-purple-200' : 'border-purple-200'} shadow-sm transition-all cursor-pointer flex flex-col items-center">
+                  <span class="text-2xl mb-1">🛏️</span>
+                  <span class="text-xs font-bold text-slate-800">Cozy Blanket</span>
+                  <span class="text-[10px] text-slate-500">Bobok siang</span>
+                </button>
+
+                <button onclick="interactBayamObject('play', event)"
+                  class="p-3 rounded-2xl bg-white/95 hover:bg-sky-100 border-2 ${state.bayamAction === 'play' ? 'border-sky-500 ring-2 ring-sky-200' : 'border-sky-200'} shadow-sm transition-all cursor-pointer flex flex-col items-center">
+                  <span class="text-2xl mb-1">🎡</span>
+                  <span class="text-xs font-bold text-slate-800">Toy Wheel</span>
+                  <span class="text-[10px] text-slate-500">Main roda</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-8">
+              <button onclick="goToChapter(5)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 hover:from-amber-500 hover:to-orange-500 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Bayam Punya Surat buat Papa!</span>
+                <span>🐾</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function interactBayamObject(action, e) {
+      state.bayamAction = action;
+      const lines = {
+        eat: "papa, bayam mau makan! nyam nyam kuacinya enak banget!",
+        peek: "paphu, papa lagi sibuk nggak? bayam ngintip nih!",
+        sleep: "zzZ... bayam bobok dulu di selimut hangat papa sama paphu...",
+        play: "bayam mau diperhatiin juga! liat bayam lari kenceng!"
+      };
+      state.bayamSpeech = lines[action];
+      soundEngine.playSfx(action === 'sleep' ? 'soft' : 'squeak');
+      if (action === 'eat' || action === 'play') {
+        burstHearts(8, e ? e.clientX : window.innerWidth / 2, e ? e.clientY : window.innerHeight / 2);
+      }
+      renderChapter(4);
+    }
+
+    function pokeBayamCharacter(e) {
+      const randomQuotes = [
+        "bayam anak papa dan paphu paling gemes!",
+        "papa, jangan lupa elus bayam hari ini ya!",
+        "paphu bilang papa ganteng banget hari ini!",
+        "cicit! bayam sayang papa sama paphu!"
+      ];
+      state.bayamAction = 'play';
+      state.bayamSpeech = randomQuotes[Math.floor(Math.random() * randomQuotes.length)];
+      soundEngine.playSfx('squeak');
+      burstHearts(7, e.clientX, e.clientY);
+      renderChapter(4);
+    }
+
+    /* --------------------------------------------------------------------------
+       5. CHAPTER FIVE — A LETTER FROM BAYAM TO PAPA
+       -------------------------------------------------------------------------- */
+    function renderChapterFive() {
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card washi-tape rounded-[2rem] p-6 sm:p-10 relative">
+            <div class="text-center mb-6">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+                Chapter Five
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">A LETTER FROM BAYAM TO PAPA</h2>
+              <p class="text-sm text-slate-500 mt-1">Ditulis pakai cakar kecil dengan penuh cinta (dibantu ngetik sama Paphu).</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-6 max-w-3xl mx-auto">
+              <!-- Cute Bayam Sitting Beside the Letter -->
+              <div class="w-36 h-36 sm:w-44 sm:h-44 shrink-0 animate-float">
+                ${getBayamSVG('happy')}
+                <p class="text-center text-xs font-bold text-amber-800 bg-amber-100 rounded-full px-3 py-1 -mt-2 border border-amber-200">
+                  Anak Papa & Paphu 🐾
+                </p>
+              </div>
+
+              <!-- Paw-Decorated Envelope / Letter -->
+              <div class="flex-1 w-full">
+                ${!state.bayamLetterOpened ? `
+                  <div onclick="openBayamLetter(event)"
+                    class="cursor-pointer rounded-3xl bg-gradient-to-br from-amber-50 via-yellow-50 to-pink-50 border-2 border-amber-300 p-7 text-center shadow-md hover:scale-[1.02] transition-all">
+                    <div class="text-2xl tracking-widest mb-2">🐾 🐾 🐾</div>
+                    <h3 class="font-hand text-3xl font-bold text-slate-800">Buat Papa Dipta Tersayang</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Dari: Bayam (anak Papa dan Paphu)</p>
+                    <button class="mt-5 px-6 py-2.5 rounded-full bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold text-xs sm:text-sm shadow-sm">
+                      Buka Surat Cakar Bayam ✉️
+                    </button>
+                  </div>
+                ` : `
+                  <article class="animate-page bg-[#fffef8] border-2 border-amber-300 rounded-3xl p-5 sm:p-7 shadow-inner relative">
+                    <div class="flex justify-between items-center border-b border-amber-100 pb-2.5 mb-4">
+                      <span class="font-hand text-2xl sm:text-3xl font-bold text-amber-700">Halo Papa Dipta! 🐹💛</span>
+                      <span class="text-base">🐾🐾</span>
+                    </div>
+
+                    <div class="space-y-3.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+                      <p>
+                        Papa, ini Bayam! Bayam mau bilang makasih banyak ya karena Papa sama Paphu udah mau rawat Bayam dengan penuh sayang. Bayam seneng banget punya keluarga kecil kayak kita. Bayam ngerasa beruntung banget bisa jadi anak Papa dan Paphu.
+                      </p>
+
+                      <p class="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 font-medium text-amber-950">
+                        "Papa, jangan lupa Bayam kalau udah tahun 2027. Bayam masih anak Papa, bukan hamster tetangga."
+                      </p>
+
+                      <p>
+                        Bayam bangga banget punya Papa yang baik dan penyayang. Makasih ya Papa udah selalu jagain Bayam, dan makasih juga buat Paphu yang selalu bantuin jagain Bayam kalau Papa lagi sibuk.
+                      </p>
+
+                      <p>
+                        "Bayam kadang cemburu kalau Papa sama Paphu ngobrol lama banget. Bayam juga mau ikut."
+                      </p>
+
+                      <p>
+                        "Bayam seneng banget punya Papa sama Paphu. Makasih udah mau rawat Bayam."
+                      </p>
+
+                      <p class="bg-sky-50 border border-sky-200 rounded-2xl p-3.5 font-medium text-sky-950">
+                        "Kalau Papa capek, istirahat dulu ya. Bayam sama Paphu bisa nunggu."
+                      </p>
+
+                      <p>
+                        Bayam pengen Papa selalu bahagia dan sehat terus. Bayam juga berharap Papa sama Paphu terus saling sayang satu sama lain setiap hari.
+                      </p>
+
+                      <p>
+                        "Bayam mau kita bertiga punya banyak waktu bersama. Bayam masih mau bikin Papa sama Paphu gemes."
+                      </p>
+
+                      <p class="font-bold text-amber-800 pt-2 border-t border-amber-100">
+                        "Bayam sayang Papa. Bayam sayang Paphu. Makasih udah jadi rumah buat Bayam." 🐾💛
+                      </p>
+                    </div>
+                  </article>
+                `}
+              </div>
+            </div>
+
+            <div class="mt-8 text-center">
+              <button onclick="goToChapter(6)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Istirahat Bentar & Main Mini Game!</span>
+                <span>🎮</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function openBayamLetter(e) {
+      state.bayamLetterOpened = true;
+      soundEngine.playSfx('squeak');
+      burstHearts(12, e ? e.clientX : window.innerWidth / 2, e ? e.clientY : window.innerHeight / 2);
+      renderChapter(5);
+    }
+
+    /* --------------------------------------------------------------------------
+       6. CHAPTER SIX — MINI GAME: CATCH THE HAPPINESS!
+       -------------------------------------------------------------------------- */
+    function renderChapterSix() {
+      return `
+        <section class="animate-page space-y-5">
+          <div class="storybook-card washi-blue rounded-[2rem] p-5 sm:p-8 text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+              Chapter Six • Mini Game
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">CATCH THE HAPPINESS! 🌟</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-lg mx-auto">
+              Bantu Bayam menangkap bintang, hati, dan cahaya matahari selama 30 detik! Hindari awan ngantuk ☁️ biar nggak melambat.
+            </p>
+
+            <!-- HUD Bar -->
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 my-4">
+              <div class="px-4 py-1.5 rounded-2xl bg-amber-100 border border-amber-300 text-amber-900 font-bold text-sm">
+                Score: <span id="game-score">0</span>
+              </div>
+              <div class="px-4 py-1.5 rounded-2xl bg-sky-100 border border-sky-300 text-sky-900 font-bold text-sm">
+                Time: <span id="game-timer">30</span>s
+              </div>
+              <button id="game-sfx-btn" onclick="toggleGameSfx()"
+                class="px-3.5 py-1.5 rounded-2xl bg-white border border-slate-200 text-slate-700 font-bold text-xs cursor-pointer">
+                ${state.sfxEnabled ? '🔊 SFX On' : '🔇 SFX Off'}
+              </button>
+            </div>
+
+            <!-- Responsive Canvas Container -->
+            <div id="game-wrapper" class="relative max-w-xl mx-auto rounded-3xl overflow-hidden border-4 border-amber-200 shadow-lg bg-gradient-to-b from-sky-200 via-sky-100 to-emerald-100 select-none touch-none">
+              <canvas id="happiness-canvas" class="block w-full h-[340px] sm:h-[380px] cursor-pointer"></canvas>
+
+              <!-- Start / Result Overlay -->
+              <div id="game-overlay" class="absolute inset-0 bg-white/85 backdrop-blur-sm flex flex-col items-center justify-center p-5 text-center">
+                <div class="w-20 h-20 mb-2">
+                  ${getBayamSVG('excited')}
+                </div>
+                <h3 id="game-overlay-title" class="text-xl sm:text-2xl font-bold text-slate-800">
+                  Siap Tangkap Kebahagiaan?
+                </h3>
+                <p id="game-overlay-sub" class="text-xs sm:text-sm text-slate-600 mt-1 max-w-sm">
+                  Geser keranjang pakai jari (touch), mouse, atau tombol panah Kiri/Kanan!
+                </p>
+
+                <!-- Unlocked Badge Display (Hidden until game ends) -->
+                <div id="game-badge-box" class="hidden mt-3 bg-gradient-to-r from-amber-100 via-yellow-100 to-amber-100 border-2 border-amber-400 rounded-2xl px-4 py-2.5 shadow-sm">
+                  <p class="text-[10px] font-bold uppercase tracking-widest text-amber-700">🏅 Digital Badge Unlocked</p>
+                  <p class="font-bold text-sm sm:text-base text-slate-900">"official happiness collector — 2027"</p>
+                </div>
+
+                <button id="game-start-btn" onclick="startHappinessGame()"
+                  class="mt-4 px-7 py-3 rounded-full bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-500 hover:to-yellow-500 text-slate-900 font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                  Mulai Main! 🧺
+                </button>
+              </div>
+            </div>
+
+            <!-- Mobile On-Screen Left/Right Controls -->
+            <div class="flex justify-center gap-4 mt-3 sm:hidden">
+              <button ontouchstart="setMoveDir(-1)" ontouchend="setMoveDir(0)" onmousedown="setMoveDir(-1)" onmouseup="setMoveDir(0)"
+                class="px-6 py-2.5 rounded-2xl bg-sky-100 active:bg-sky-200 border border-sky-300 font-bold text-sky-800 text-sm">
+                ◀ Kiri
+              </button>
+              <button ontouchstart="setMoveDir(1)" ontouchend="setMoveDir(0)" onmousedown="setMoveDir(1)" onmouseup="setMoveDir(0)"
+                class="px-6 py-2.5 rounded-2xl bg-sky-100 active:bg-sky-200 border border-sky-300 font-bold text-sky-800 text-sm">
+                Kanan ▶
+              </button>
+            </div>
+
+            <div class="mt-7">
+              <button onclick="goToChapter(7)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-sky-400 to-indigo-400 hover:from-sky-500 hover:to-indigo-500 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Lanjut ke Chapter Seven</span>
+                <span>🌻</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    let gameRuntime = {
+      running: false,
+      score: 0,
+      timeLeft: 30,
+      basketX: 0.5, // normalized 0..1
+      moveDir: 0,
+      items: [],
+      animId: null,
+      timerId: null
+    };
+
+    function toggleGameSfx() {
+      state.sfxEnabled = !state.sfxEnabled;
+      const btn = document.getElementById('game-sfx-btn');
+      if (btn) btn.textContent = state.sfxEnabled ? '🔊 SFX On' : '🔇 SFX Off';
+    }
+
+    function setMoveDir(dir) {
+      gameRuntime.moveDir = dir;
+    }
+
+    function initCatchHappinessGame() {
+      const canvas = document.getElementById('happiness-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resizeCanvas() {
+        const rect = canvas.getBoundingClientRect();
+        canvas.width = rect.width || 540;
+        canvas.height = rect.height || 360;
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      function updateBasketFromClientX(clientX) {
+        const rect = canvas.getBoundingClientRect();
+        const rel = (clientX - rect.left) / rect.width;
+        gameRuntime.basketX = Math.max(0.1, Math.min(0.9, rel));
+      }
+
+      const onMouseMove = (e) => {
+        if (gameRuntime.running) updateBasketFromClientX(e.clientX);
+      };
+      const onTouchMove = (e) => {
+        if (gameRuntime.running && e.touches[0]) {
+          updateBasketFromClientX(e.touches[0].clientX);
+        }
+      };
+      const onKeyDown = (e) => {
+        if (e.key === 'ArrowLeft' || e.key === 'a') gameRuntime.moveDir = -1;
+        if (e.key === 'ArrowRight' || e.key === 'd') gameRuntime.moveDir = 1;
+      };
+      const onKeyUp = (e) => {
+        if (['ArrowLeft', 'ArrowRight', 'a', 'd'].includes(e.key)) gameRuntime.moveDir = 0;
+      };
+
+      canvas.addEventListener('mousemove', onMouseMove);
+      canvas.addEventListener('touchmove', onTouchMove, { passive: true });
+      window.addEventListener('keydown', onKeyDown);
+      window.addEventListener('keyup', onKeyUp);
+
+      // Draw idle garden preview
+      drawGameFrame(ctx, canvas);
+
+      activeGameCleanup = () => {
+        gameRuntime.running = false;
+        if (gameRuntime.animId) cancelAnimationFrame(gameRuntime.animId);
+        if (gameRuntime.timerId) clearInterval(gameRuntime.timerId);
+        window.removeEventListener('resize', resizeCanvas);
+        window.removeEventListener('keydown', onKeyDown);
+        window.removeEventListener('keyup', onKeyUp);
+      };
+    }
+
+    function startHappinessGame() {
+      const canvas = document.getElementById('happiness-canvas');
+      const overlay = document.getElementById('game-overlay');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      gameRuntime.running = true;
+      gameRuntime.score = 0;
+      gameRuntime.timeLeft = 30;
+      gameRuntime.items = [];
+      gameRuntime.basketX = 0.5;
+
+      document.getElementById('game-score').textContent = '0';
+      document.getElementById('game-timer').textContent = '30';
+      overlay.classList.add('hidden');
+      soundEngine.playSfx('pop');
+
+      if (gameRuntime.timerId) clearInterval(gameRuntime.timerId);
+      gameRuntime.timerId = setInterval(() => {
+        if (!gameRuntime.running) return;
+        gameRuntime.timeLeft--;
+        const timerEl = document.getElementById('game-timer');
+        if (timerEl) timerEl.textContent = String(gameRuntime.timeLeft);
+
+        if (gameRuntime.timeLeft <= 0) {
+          endHappinessGame();
+        }
+      }, 1000);
+
+      let lastSpawn = 0;
+      function loop(timestamp) {
+        if (!gameRuntime.running) return;
+
+        // Keyboard / button movement
+        if (gameRuntime.moveDir !== 0) {
+          gameRuntime.basketX = Math.max(0.1, Math.min(0.9, gameRuntime.basketX + gameRuntime.moveDir * 0.018));
+        }
+
+        // Spawn tokens
+        if (timestamp - lastSpawn > 540) {
+          lastSpawn = timestamp;
+          const pool = [
+            { emoji: '⭐', points: 10, type: 'good' },
+            { emoji: '💛', points: 15, type: 'good' },
+            { emoji: '☀️', points: 20, type: 'good' },
+            { emoji: '🌸', points: 10, type: 'good' },
+            { emoji: '☁️', points: -5, type: 'sleepy' }
+          ];
+          const chosen = pool[Math.floor(Math.random() * pool.length)];
+          gameRuntime.items.push({
+            x: 0.1 + Math.random() * 0.8,
+            y: -25,
+            speed: 2.3 + Math.random() * 1.9,
+            ...chosen
+          });
+        }
+
+        // Update items & collision
+        const bx = gameRuntime.basketX * canvas.width;
+        const by = canvas.height - 46;
+
+        for (let i = gameRuntime.items.length - 1; i >= 0; i--) {
+          const it = gameRuntime.items[i];
+          it.y += it.speed;
+          const ix = it.x * canvas.width;
+
+          if (Math.abs(ix - bx) < 44 && Math.abs(it.y - by) < 30) {
+            gameRuntime.score = Math.max(0, gameRuntime.score + it.points);
+            const scoreEl = document.getElementById('game-score');
+            if (scoreEl) scoreEl.textContent = String(gameRuntime.score);
+
+            if (it.type === 'good') {
+              soundEngine.playSfx('sparkle');
+            } else {
+              soundEngine.playSfx('soft');
+            }
+            gameRuntime.items.splice(i, 1);
+            continue;
+          }
+
+          if (it.y > canvas.height + 30) {
+            gameRuntime.items.splice(i, 1);
+          }
+        }
+
+        drawGameFrame(ctx, canvas);
+        gameRuntime.animId = requestAnimationFrame(loop);
+      }
+
+      gameRuntime.animId = requestAnimationFrame(loop);
+    }
+
+    function drawGameFrame(ctx, canvas) {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      // Sunny Garden Ground
+      ctx.fillStyle = '#86efac';
+      ctx.fillRect(0, h - 28, w, 28);
+
+      // Bayam cheering on the grass corner
+      ctx.font = '26px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('🐹', 32, h - 14);
+
+      // Falling tokens
+      ctx.font = '28px sans-serif';
+      gameRuntime.items.forEach(it => {
+        ctx.fillText(it.emoji, it.x * w, it.y);
+      });
+
+      // Woven Picnic Basket
+      const bx = gameRuntime.basketX * w;
+      const by = h - 46;
+      ctx.fillStyle = '#d97706';
+      ctx.beginPath();
+      ctx.roundRect(bx - 36, by - 10, 72, 26, 8);
+      ctx.fill();
+      ctx.strokeStyle = '#92400e';
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // Basket rim
+      ctx.fillStyle = '#fbbf24';
+      ctx.fillRect(bx - 40, by - 14, 80, 7);
+    }
+
+    function endHappinessGame() {
+      gameRuntime.running = false;
+      if (gameRuntime.timerId) clearInterval(gameRuntime.timerId);
+      if (gameRuntime.animId) cancelAnimationFrame(gameRuntime.animId);
+
+      state.badgeUnlocked = true;
+      state.gameHighScore = Math.max(state.gameHighScore, gameRuntime.score);
+
+      const overlay = document.getElementById('game-overlay');
+      const title = document.getElementById('game-overlay-title');
+      const sub = document.getElementById('game-overlay-sub');
+      const badgeBox = document.getElementById('game-badge-box');
+      const btn = document.getElementById('game-start-btn');
+
+      if (overlay && title && sub && badgeBox && btn) {
+        title.textContent = 'yay! papa collected so much happiness!';
+        sub.textContent = `Score Papa: ${gameRuntime.score} poin — bayam is so proud of papa! 🐹💛`;
+        badgeBox.classList.remove('hidden');
+        btn.textContent = 'Main Lagi (Restart) 🔄';
+        overlay.classList.remove('hidden');
+      }
+
+      soundEngine.playSfx('sparkle');
+      burstHearts(18);
+    }
+
+    /* --------------------------------------------------------------------------
+       7. CHAPTER SEVEN — FOR YOUR HARD DAYS (EMOTIONAL HEALTH SANCTUARY)
+       -------------------------------------------------------------------------- */
+    function renderChapterSeven() {
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card rounded-[2rem] p-6 sm:p-10 bg-gradient-to-b from-[#fffdf8] via-[#fefce8]/90 to-[#e0f2fe]/85 border-2 border-amber-200 relative overflow-hidden">
+            <div class="text-center mb-6">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+                Chapter Seven • Peaceful Garden
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">FOR YOUR HARD DAYS 🌻</h2>
+              <p class="text-sm text-slate-600 mt-1">Halaman paling hangat di buku ini, khusus buat Mas Dipta.</p>
+            </div>
+
+            <!-- Main Heartfelt Message from Aku -->
+            <div class="max-w-2xl mx-auto space-y-5 font-serif text-slate-700 text-base sm:text-[17px] leading-relaxed">
+              <div class="bg-white/90 border border-amber-200 rounded-3xl p-6 sm:p-7 shadow-sm space-y-4">
+                <p>
+                  Aku bangga banget sama kamu, Mas. Aku tahu perjalanan yang kamu lewati sekarang nggak selalu mudah. Mungkin masih ada hari-hari yang berat, mungkin masih ada hal-hal yang harus kamu hadapi. Tapi aku harap kamu nggak lupa kalau kamu sudah melewati banyak hal sampai sejauh ini.
+                </p>
+                <p>
+                  Aku berharap 2027 jadi tahun yang lebih baik buat kamu. Semoga kesehatan kamu semakin membaik, semoga ada lebih banyak hari yang terasa ringan, dan semoga kamu bisa kembali menikmati banyak hal yang kamu suka.
+                </p>
+                <p class="font-semibold text-slate-800">
+                  Kamu nggak harus selalu kuat. Kalau capek, istirahat. Kalau butuh waktu, ambil waktumu. Aku tetap bangga sama kamu.
+                </p>
+              </div>
+
+              <!-- A Wish for a Longer Life Together -->
+              <div class="bg-sky-50/90 border border-sky-200 rounded-3xl p-6 sm:p-7 shadow-sm space-y-4">
+                <p>
+                  Aku pengen kita hidup lebih lama lagi, sayang. Masih banyak cerita yang belum kita punya. Masih banyak hal sederhana yang pengen aku lakuin sama kamu. Aku pengen kita punya waktu yang panjang buat saling nemenin, saling jagain, dan ngerawat Bayam bareng-bareng.
+                </p>
+                <p>
+                  Aku pengen suatu hari nanti kita bisa melihat kembali perjalanan ini dan bersyukur karena masih punya banyak kesempatan buat tertawa bersama.
+                </p>
+              </div>
+
+              <!-- Bayam's Little Message -->
+              <div class="bg-amber-50/95 border-2 border-amber-200 rounded-3xl p-5 flex flex-col sm:flex-row items-center gap-4 font-sans">
+                <div class="w-24 h-24 shrink-0">
+                  ${getBayamSVG('happy')}
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Pesan Kecil dari Bayam 🐾</span>
+                  <p class="text-sm sm:text-base text-slate-800 font-medium mt-1 leading-relaxed">
+                    "Papa, Bayam bangga banget punya Papa. Papa nggak harus selalu kuat, ya. Bayam cuma mau Papa bahagia dan punya banyak hari baik. Bayam masih mau nemenin Papa lama-lama."
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Peaceful Garden & "Send Papa Some Sunshine" Button -->
+            <div class="mt-8 text-center">
+              <button onclick="sendPapaSunshine(event)"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-300 via-yellow-300 to-amber-400 hover:from-amber-400 hover:to-yellow-400 text-slate-900 font-bold text-sm sm:text-base shadow-[0_8px_25px_rgba(250,204,21,0.45)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                <span>send papa some sunshine</span>
+                <span class="text-xl">☀️</span>
+              </button>
+
+              <!-- Blooming Flower Garden Strip -->
+              <div id="sunshine-garden" class="mt-6 min-h-[90px] flex flex-col items-center justify-center">
+                ${state.sunshineSent ? `
+                  <div class="animate-sparkle space-y-3">
+                    <div class="flex justify-center gap-3 sm:gap-5 text-3xl sm:text-4xl">
+                      <span class="animate-bloom" style="animation-delay: 0.05s">🌻</span>
+                      <span class="animate-bloom" style="animation-delay: 0.15s">🌷</span>
+                      <span class="animate-bloom" style="animation-delay: 0.25s">🌼</span>
+                      <span class="animate-bloom" style="animation-delay: 0.35s">🌸</span>
+                      <span class="animate-bloom" style="animation-delay: 0.45s">🌻</span>
+                    </div>
+                    <p class="inline-block px-5 py-2 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-bold text-sm sm:text-base shadow-sm">
+                      "you deserve more sunny days, mas." ☀️💛
+                    </p>
+                  </div>
+                ` : `
+                  <p class="text-xs text-slate-400">Klik tombol di atas untuk menumbuhkan bunga & cahaya hangat buat Papa...</p>
+                `}
+              </div>
+            </div>
+
+            <div class="mt-8 text-center">
+              <button onclick="goToChapter(8)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-sky-400 to-blue-500 hover:from-sky-500 hover:to-blue-600 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Lihat Wish List 2027 Kita</span>
+                <span>✨</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function sendPapaSunshine(e) {
+      state.sunshineSent = true;
+      const globalSun = document.getElementById('global-sun');
+      if (globalSun) {
+        globalSun.classList.add('scale-125');
+      }
+      soundEngine.playSfx('sparkle');
+      burstHearts(20, e ? e.clientX : window.innerWidth / 2, e ? e.clientY : window.innerHeight / 2);
+      renderChapter(7);
+    }
+
+    /* --------------------------------------------------------------------------
+       8. CHAPTER EIGHT — OUR 2027 WISH LIST (10 INTERACTIVE ITEMS)
+       -------------------------------------------------------------------------- */
+    const WISHLIST_ITEMS = [
+      "make more memories together.",
+      "laugh at silly things.",
+      "celebrate little milestones.",
+      "have more happy days.",
+      "support one another.",
+      "spend quality time together.",
+      "take care of our little family.",
+      "watch Bayam grow.",
+      "create new traditions.",
+      "welcome another year together."
+    ];
+
+    function renderChapterEight() {
+      const checkedCount = WISHLIST_ITEMS.filter((_, idx) => !!state.wishlistChecked[idx]).length;
+      const allChecked = checkedCount === WISHLIST_ITEMS.length;
+
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card washi-yellow rounded-[2rem] p-6 sm:p-10">
+            <div class="text-center mb-6">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-purple-100 text-purple-700 text-xs font-bold uppercase tracking-wider mb-2">
+                Chapter Eight • Bucket List
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-bold text-slate-800">little things waiting for us in 2027.</h2>
+              <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                Centang satu per satu hal kecil yang pengen kita nikmati bareng (${checkedCount}/${WISHLIST_ITEMS.length})
+              </p>
+            </div>
+
+            <!-- Interactive Checklist Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto">
+              ${WISHLIST_ITEMS.map((item, idx) => {
+                const isChecked = !!state.wishlistChecked[idx];
+                return `
+                  <button onclick="toggleWishItem(${idx}, event)"
+                    class="flex items-center justify-between gap-3 p-3.5 rounded-2xl border-2 text-left transition-all cursor-pointer ${
+                      isChecked
+                        ? 'bg-gradient-to-r from-amber-50 to-yellow-50 border-amber-300 shadow-sm'
+                        : 'bg-white hover:bg-sky-50 border-sky-100'
+                    }">
+                    <div class="flex items-center gap-3">
+                      <span class="w-6 h-6 rounded-lg flex items-center justify-center border-2 text-xs font-bold transition-all ${
+                        isChecked
+                          ? 'bg-amber-400 border-amber-500 text-white scale-110'
+                          : 'border-slate-300 bg-white text-transparent'
+                      }">
+                        ✓
+                      </span>
+                      <span class="text-sm sm:text-base font-semibold ${isChecked ? 'text-slate-800' : 'text-slate-600'}">
+                        ${item}
+                      </span>
+                    </div>
+                    ${isChecked ? `<span class="animate-sparkle text-lg">⭐</span>` : `<span class="text-slate-300 text-sm">☆</span>`}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- All Checked Celebration Banner -->
+            ${allChecked ? `
+              <div class="animate-sparkle mt-6 max-w-lg mx-auto rounded-2xl bg-gradient-to-r from-amber-100 via-pink-100 to-sky-100 border-2 border-amber-300 p-4 text-center shadow-md">
+                <p class="text-lg">🌟 ✨ 💛 ✨ 🌟</p>
+                <p class="font-bold text-base sm:text-lg text-slate-800 mt-1">
+                  "look at all the beautiful little things waiting for us."
+                </p>
+              </div>
+            ` : `
+              <div class="mt-5 text-center">
+                <button onclick="checkAllWishes(event)"
+                  class="text-xs font-bold text-sky-600 hover:text-sky-800 underline cursor-pointer">
+                  Centang Semua Harapan ✨
+                </button>
+              </div>
+            `}
+
+            <div class="mt-8 text-center">
+              <button onclick="goToChapter(9)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-400 via-pink-400 to-sky-400 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Menuju Perayaan 2027!</span>
+                <span>🎉</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function toggleWishItem(idx, e) {
+      state.wishlistChecked[idx] = !state.wishlistChecked[idx];
+      if (state.wishlistChecked[idx]) {
+        soundEngine.playSfx('sparkle');
+        burstHearts(5, e.clientX, e.clientY);
+      } else {
+        soundEngine.playSfx('soft');
+      }
+      renderChapter(8);
+    }
+
+    function checkAllWishes(e) {
+      WISHLIST_ITEMS.forEach((_, idx) => {
+        state.wishlistChecked[idx] = true;
+      });
+      soundEngine.playSfx('sparkle');
+      burstHearts(18, e.clientX, e.clientY);
+      renderChapter(8);
+    }
+
+    /* --------------------------------------------------------------------------
+       9. CHAPTER NINE — HELLO, 2027! (REAL-TIME COUNTDOWN & CELEBRATION)
+       -------------------------------------------------------------------------- */
+    function renderChapterNine() {
+      const target2027 = new Date('2027-01-01T00:00:00').getTime();
+      const now = Date.now();
+      const hasArrived = now >= target2027 || state.forceCelebration;
+
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card rounded-[2rem] p-6 sm:p-10 text-center bg-gradient-to-b from-sky-50 via-white to-amber-50 border-2 border-amber-300 relative overflow-hidden">
+            <!-- Pastel Fireworks & Floating Balloons Header Decoration -->
+            <div class="flex justify-between items-center text-2xl sm:text-3xl mb-2 select-none" aria-hidden="true">
+              <span class="animate-float">🎈</span>
+              <span>🎆</span>
+              <span class="animate-float" style="animation-delay: -1.5s">🎈</span>
+            </div>
+
+            <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
+              Chapter Nine • New Year Celebration
+            </span>
+
+            <!-- Large 2027 Calendar Badge -->
+            <div class="max-w-xs mx-auto rounded-3xl bg-white border-4 border-amber-300 shadow-lg overflow-hidden my-3">
+              <div class="bg-gradient-to-r from-sky-400 via-pink-400 to-amber-400 text-white text-xs font-bold py-1.5 tracking-widest uppercase">
+                January 1 • Bright New Morning
+              </div>
+              <div class="py-4 px-5">
+                <div class="text-5xl sm:text-6xl font-bold text-amber-500">2027</div>
+              </div>
+            </div>
+
+            ${!hasArrived ? `
+              <!-- Real-time Countdown to January 1, 2027 -->
+              <div class="my-5">
+                <p class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mb-3">
+                  Countdown menuju 1 Januari 2027:
+                </p>
+                <div id="ny-countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-3 max-w-md mx-auto">
+                  <div class="bg-sky-100/80 border border-sky-200 rounded-2xl p-2.5">
+                    <div id="cd-days" class="text-xl sm:text-3xl font-bold text-sky-800">--</div>
+                    <div class="text-[10px] font-bold uppercase text-sky-600">Days</div>
+                  </div>
+                  <div class="bg-pink-100/80 border border-pink-200 rounded-2xl p-2.5">
+                    <div id="cd-hours" class="text-xl sm:text-3xl font-bold text-pink-800">--</div>
+                    <div class="text-[10px] font-bold uppercase text-pink-600">Hours</div>
+                  </div>
+                  <div class="bg-purple-100/80 border border-purple-200 rounded-2xl p-2.5">
+                    <div id="cd-mins" class="text-xl sm:text-3xl font-bold text-purple-800">--</div>
+                    <div class="text-[10px] font-bold uppercase text-purple-600">Mins</div>
+                  </div>
+                  <div class="bg-amber-100/80 border border-amber-200 rounded-2xl p-2.5">
+                    <div id="cd-secs" class="text-xl sm:text-3xl font-bold text-amber-800">--</div>
+                    <div class="text-[10px] font-bold uppercase text-amber-600">Secs</div>
+                  </div>
+                </div>
+
+                <button onclick="triggerEarlyCelebration(event)"
+                  class="mt-4 px-5 py-2 rounded-full bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-900 text-xs font-bold cursor-pointer transition-all">
+                  ✨ Rayakan & Buka Kembang Api Sekarang!
+                </button>
+              </div>
+            ` : `
+              <!-- Celebration Display -->
+              <div class="animate-sparkle my-5 space-y-2">
+                <div class="text-3xl sm:text-4xl">🎆🌸🎈☀️🎊</div>
+                <h2 class="text-3xl sm:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-pink-500 to-amber-500">
+                  HELLO, 2027!
+                </h2>
+                <p class="font-serif text-base sm:text-lg text-slate-700 max-w-md mx-auto">
+                  "may this year be kinder, brighter, and full of beautiful little moments."
+                </p>
+              </div>
+            `}
+
+            <!-- Interactive Surprise Gift Box -->
+            <div class="mt-6 max-w-md mx-auto">
+              ${!state.giftBoxOpened ? `
+                <div onclick="openNewYearGiftBox(event)"
+                  class="cursor-pointer group rounded-3xl bg-gradient-to-br from-pink-100 via-purple-50 to-amber-100 border-2 border-pink-300 p-6 shadow-md hover:scale-105 transition-all">
+                  <div class="text-5xl mb-2 group-hover:animate-bounce">🎁</div>
+                  <h3 class="font-bold text-base sm:text-lg text-slate-800">Kado Kejutan Tahun Baru buat Mas Dipta</h3>
+                  <p class="text-xs text-slate-600 mt-1">Klik kotak kado ini untuk membuka pesan rahasia di dalamnya!</p>
+                </div>
+              ` : `
+                <div class="animate-sparkle rounded-3xl bg-white border-2 border-amber-300 p-6 shadow-lg text-left relative">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-0.5 rounded-full">
+                      🎁 Surprise Message Unlocked
+                    </span>
+                    <span class="text-xl">💛</span>
+                  </div>
+                  <p class="font-serif text-sm sm:text-base text-slate-700 leading-relaxed">
+                    "Mas Sayang, kado terbaikku di tahun 2027 bukan barang mewah—tapi kesempatan buat tetap jalan di sebelah kamu, megang tangan kamu di hari cerah maupun mendung, dan ketawa bareng kamu sama Bayam setiap hari. Happy New Year, cintaku!"
+                  </p>
+                </div>
+              `}
+            </div>
+
+            <div class="mt-8">
+              <button onclick="goToChapter(10)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-sky-400 to-blue-500 hover:from-sky-500 hover:to-blue-600 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>Buka Halaman Terakhir</span>
+                <span>📖</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function initNewYearCountdown() {
+      const target2027 = new Date('2027-01-01T00:00:00').getTime();
+
+      function updateClock() {
+        const now = Date.now();
+        const diff = target2027 - now;
+        if (diff <= 0) {
+          if (countdownInterval) clearInterval(countdownInterval);
+          if (!state.forceCelebration) {
+            state.forceCelebration = true;
+            renderChapter(9);
+          }
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        const dEl = document.getElementById('cd-days');
+        const hEl = document.getElementById('cd-hours');
+        const mEl = document.getElementById('cd-mins');
+        const sEl = document.getElementById('cd-secs');
+        if (dEl) dEl.textContent = String(days).padStart(2, '0');
+        if (hEl) hEl.textContent = String(hours).padStart(2, '0');
+        if (mEl) mEl.textContent = String(mins).padStart(2, '0');
+        if (sEl) sEl.textContent = String(secs).padStart(2, '0');
+      }
+
+      updateClock();
+      countdownInterval = setInterval(updateClock, 1000);
+    }
+
+    function triggerEarlyCelebration(e) {
+      state.forceCelebration = true;
+      soundEngine.playSfx('sparkle');
+      burstHearts(24, e.clientX, e.clientY);
+      renderChapter(9);
+    }
+
+    function openNewYearGiftBox(e) {
+      state.giftBoxOpened = true;
+      soundEngine.playSfx('sparkle');
+      burstHearts(20, e.clientX, e.clientY);
+      renderChapter(9);
+    }
+
+    /* --------------------------------------------------------------------------
+       10. FINAL CHAPTER — STILL YOU, STILL US
+       -------------------------------------------------------------------------- */
+    function renderFinalChapter() {
+      return `
+        <section class="animate-page space-y-6">
+          <div class="storybook-card washi-tape rounded-[2rem] p-6 sm:p-10 text-center bg-gradient-to-b from-[#fffdf9] via-sky-50/70 to-amber-50/80 border-2 border-amber-200">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-sky-100 text-sky-700 text-xs font-bold uppercase tracking-wider mb-3">
+              Final Page
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-slate-800 mb-4">STILL YOU, STILL US</h2>
+
+            <!-- Family Illustration: Aku, Dipta, and Bayam in Sunny Flower Meadow -->
+            <div class="my-4">
+              ${getFamilyIllustrationSVG()}
+            </div>
+
+            <!-- Final Storybook Closing Message -->
+            <div class="max-w-xl mx-auto font-serif text-slate-700 text-base sm:text-lg leading-relaxed space-y-3.5 bg-white/85 rounded-3xl p-6 sm:p-8 border border-amber-100 shadow-sm">
+              <p>another year has passed.</p>
+              <p>and somehow, after everything, i still want more days with you.</p>
+              <p>
+                i hope this year gives you more reasons to smile, more peaceful days, more happiness, and more moments to be proud of yourself.
+              </p>
+              <p class="font-semibold text-slate-800">thank you for being part of my life.</p>
+              <p>
+                i hope we get to live a long, happy life together. i still want to make memories with you, take care of our little family, and watch Bayam grow with us.
+              </p>
+              <p>we still have so many stories to write.</p>
+              <p class="text-sky-700 font-semibold">happy new year, mas sayang.</p>
+              <p class="text-amber-600 font-bold text-xl">a brighter year, still us.</p>
+            </div>
+
+            <!-- Final Banner -->
+            <div class="my-7 py-4 px-6 rounded-2xl bg-gradient-to-r from-amber-200/80 via-yellow-200/90 to-amber-200/80 border border-amber-300 inline-block shadow-sm">
+              <p class="text-lg sm:text-2xl font-bold tracking-wider text-slate-900">
+                THE NEXT CHAPTER IS OURS. ☀️
+              </p>
+            </div>
+
+            <!-- Read Our Story Again Button -->
+            <div>
+              <button onclick="restartStorybook(event)"
+                class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-pink-400 to-rose-400 hover:from-pink-500 hover:to-rose-500 text-white font-bold text-sm sm:text-base shadow-md hover:scale-105 transition-all cursor-pointer">
+                <span>read our story again</span>
+                <span>🔄</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function restartStorybook(e) {
+      soundEngine.playSfx('sparkle');
+      burstHearts(16, e.clientX, e.clientY);
+      goToChapter(0);
+    }
+
+    /* ==========================================================================
+       7. INITIALIZE ON WINDOW LOAD
+       ========================================================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      updateNavControls();
+      renderChapter(0);
+    });
+  </script>
+</body>
+</html>
